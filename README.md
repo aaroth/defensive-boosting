@@ -6,6 +6,9 @@ Roth.  The implementation includes the Defensive Booster, its strongly
 adaptive variant, the comparison algorithms used in the paper, all synthetic
 generators, and loaders for the public real-data streams.
 
+**Paper:** [Defensive Boosting for Online Probabilistic Forecasting](https://arxiv.org/abs/2608.13554)
+(arXiv:2608.13554).
+
 The experiment pipeline does not redistribute datasets.  It downloads each
 public dataset from its original source, preserves the released order, and
 caches the raw and processed files locally under `experiments/data/`.
@@ -122,5 +125,20 @@ uses only contexts observed before the current round.
 
 ## License and citation
 
-The code is released under the MIT License.  Citation metadata is provided in
+The code is released under the MIT License.  If you use this repository,
+please cite the accompanying paper:
+
+```bibtex
+@misc{noarov2026defensive,
+  title         = {Defensive Boosting for Online Probabilistic Forecasting},
+  author        = {Georgy Noarov and Aaron Roth},
+  year          = {2026},
+  eprint        = {2608.13554},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2608.13554}
+}
+```
+
+Machine-readable citation metadata is provided in
 [`CITATION.cff`](CITATION.cff).
