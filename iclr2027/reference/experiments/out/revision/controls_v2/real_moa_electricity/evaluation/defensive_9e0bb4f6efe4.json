@@ -1,0 +1,182 @@
+{
+  "chronological_blocks": [
+    {
+      "classification_error": 0.07944827586206897,
+      "end": 12687,
+      "mse": 0.059214987623886904,
+      "randomized_error": 0.11659127458452916,
+      "rounds": 3625,
+      "start": 9062
+    },
+    {
+      "classification_error": 0.07641379310344827,
+      "end": 16312,
+      "mse": 0.057983169127030935,
+      "randomized_error": 0.11659210613579486,
+      "rounds": 3625,
+      "start": 12687
+    },
+    {
+      "classification_error": 0.08689655172413793,
+      "end": 19937,
+      "mse": 0.06259496366819323,
+      "randomized_error": 0.12522063848745657,
+      "rounds": 3625,
+      "start": 16312
+    },
+    {
+      "classification_error": 0.12248275862068965,
+      "end": 23562,
+      "mse": 0.08619677627921418,
+      "randomized_error": 0.169572939945785,
+      "rounds": 3625,
+      "start": 19937
+    },
+    {
+      "classification_error": 0.1726896551724138,
+      "end": 27187,
+      "mse": 0.11808009181461471,
+      "randomized_error": 0.23844007983680898,
+      "rounds": 3625,
+      "start": 23562
+    },
+    {
+      "classification_error": 0.19310344827586207,
+      "end": 30812,
+      "mse": 0.1322255121910097,
+      "randomized_error": 0.2640371788926208,
+      "rounds": 3625,
+      "start": 27187
+    },
+    {
+      "classification_error": 0.1395862068965517,
+      "end": 34437,
+      "mse": 0.10195403008017437,
+      "randomized_error": 0.20421366540927066,
+      "rounds": 3625,
+      "start": 30812
+    },
+    {
+      "classification_error": 0.13186206896551725,
+      "end": 38062,
+      "mse": 0.09231142792589551,
+      "randomized_error": 0.18177135872578348,
+      "rounds": 3625,
+      "start": 34437
+    },
+    {
+      "classification_error": 0.08744827586206896,
+      "end": 41687,
+      "mse": 0.06527208218463468,
+      "randomized_error": 0.13168806692132076,
+      "rounds": 3625,
+      "start": 38062
+    },
+    {
+      "classification_error": 0.11282758620689655,
+      "end": 45312,
+      "mse": 0.07929736941959101,
+      "randomized_error": 0.1575875237808946,
+      "rounds": 3625,
+      "start": 41687
+    }
+  ],
+  "diagnostics": {
+    "reliability": [
+      {
+        "bin": 0,
+        "count": 12951,
+        "mean_prediction": 0.008733040389179573,
+        "positive_fraction": 0.02023009806192572
+      },
+      {
+        "bin": 1,
+        "count": 2167,
+        "mean_prediction": 0.15039981665982127,
+        "positive_fraction": 0.08860175357637287
+      },
+      {
+        "bin": 2,
+        "count": 2073,
+        "mean_prediction": 0.24880184965879962,
+        "positive_fraction": 0.18716835504100338
+      },
+      {
+        "bin": 3,
+        "count": 2204,
+        "mean_prediction": 0.3495744487034022,
+        "positive_fraction": 0.323502722323049
+      },
+      {
+        "bin": 4,
+        "count": 2195,
+        "mean_prediction": 0.44851576359537265,
+        "positive_fraction": 0.45011389521640094
+      },
+      {
+        "bin": 5,
+        "count": 1862,
+        "mean_prediction": 0.5482238595320035,
+        "positive_fraction": 0.5929108485499462
+      },
+      {
+        "bin": 6,
+        "count": 1548,
+        "mean_prediction": 0.6488654961304302,
+        "positive_fraction": 0.7002583979328165
+      },
+      {
+        "bin": 7,
+        "count": 1324,
+        "mean_prediction": 0.7488284057041095,
+        "positive_fraction": 0.8194864048338368
+      },
+      {
+        "bin": 8,
+        "count": 1270,
+        "mean_prediction": 0.8488672126258563,
+        "positive_fraction": 0.9023622047244094
+      },
+      {
+        "bin": 9,
+        "count": 8656,
+        "mean_prediction": 0.9930834066240524,
+        "positive_fraction": 0.9731977818853974
+      }
+    ],
+    "root": {
+      "boundary_fraction": 0.5011586206896552,
+      "differs_from_clipped_root_fraction": 0.0,
+      "interior_fraction": 0.49884137931034483,
+      "positive_slope_fraction": 0.0,
+      "rounds": 36250,
+      "zero_function_fraction": 0.0,
+      "zero_slope_fraction": 0.0
+    }
+  },
+  "elapsed_seconds": 0.5531684580000018,
+  "evaluation": {
+    "classification_error": 0.12027586206896551,
+    "mse": 0.08551304103142453,
+    "randomized_error": 0.17057148327202648,
+    "rounds": 36250
+  },
+  "evaluation_microseconds_per_round": 12.090443668965486,
+  "evaluation_timing_seconds": [
+    0.4382785829999989
+  ],
+  "id": "defensive_9e0bb4f6efe4",
+  "search_seconds": 0.11304333400000388,
+  "selection_group": "defensive",
+  "specification": {
+    "family": "defensive"
+  },
+  "stream": "real_moa_electricity",
+  "timing_note": "prediction/update plus common score logging; diagnostics excluded; exploratory timing",
+  "validation": {
+    "classification_error": 0.061796512911057165,
+    "mse": 0.0465342201962222,
+    "randomized_error": 0.09207741789902872,
+    "rounds": 4531
+  }
+}

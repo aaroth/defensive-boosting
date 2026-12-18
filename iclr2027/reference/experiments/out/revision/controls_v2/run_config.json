@@ -1,0 +1,36 @@
+{
+  "code_sha256": "b722062133043a1c9f26dad5749a4a396a02d3602a93d5f3743b400a096e12e8",
+  "compact_grid": false,
+  "counts": [
+    1,
+    5,
+    20,
+    100
+  ],
+  "datasets": [
+    "bank",
+    "electricity",
+    "airlines",
+    "occupancy",
+    "appliances",
+    "bike",
+    "traffic"
+  ],
+  "dim": 128,
+  "extended_controls": true,
+  "families": [
+    "defensive",
+    "unboosted",
+    "ridge",
+    "vaw",
+    "logistic",
+    "squared_ogd"
+  ],
+  "features": "linear",
+  "initialization_fraction": 0.1,
+  "max_rows": null,
+  "out": "experiments/out/revision/controls_v2",
+  "stump_quantiles": 9,
+  "timing_repeats": 1,
+  "validation_end_fraction": 0.2
+}

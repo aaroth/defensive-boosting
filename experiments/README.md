@@ -1,8 +1,13 @@
 # Online Boosting Experiments
 
-For environment setup and the one-command paper reproduction workflow, see
-the [repository README](../README.md).  The commands below expose the
-underlying runner directly.
+For the ICLR paper, start with the [reproduction instructions](../README.md).
+The [ICLR experiments](#iclr-experiments) below describe individual
+runners. Run them in a fresh workspace, not the published results archive.
+
+## Earlier arXiv experiments
+
+The first part of this document covers the original protocol and uses
+the [preprint environment](../ARXIV.md).
 
 This package compares eight main online binary-prediction procedures on shared datasets and includes the strongly adaptive extension studied in the appendix:
 
@@ -207,3 +212,238 @@ The tracked files in `experiments/reference/` contain the aggregate metrics
 reported in the paper.  `scripts/check_results.py` compares a new
 `aggregate.json` against one of these references while ignoring machine-specific
 runtime fields.
+
+## ICLR experiments
+
+The ICLR experiments select parameters on a chronological validation prefix
+and score on later rounds. The real-data runner is
+`python3 -m experiments.run_revision`; it preserves all validation candidates,
+freezes selections before evaluation, saves prediction traces, and supports
+resuming runs with identical inputs and source code. A separate report command
+collects completed runs without selecting methods by test performance:
+
+```sh
+python3 -m experiments.report_revision \
+  experiments/out/revision/controls_v2 experiments/out/revision/linear_v1 \
+  --out experiments/out/revision/report
+```
+
+These runs use a different scored segment from the preprint. Do not merge
+their numerical results into the original tables without identifying the
+changed evaluation protocol. The launcher includes the other four real-data
+configurations in the same report, including the threshold comparisons.
+
+## Exploratory Nonlinear Oracles
+
+These experiments use weighted online classification trees as heuristic linear-loss oracles;
+we do not claim worst-case regret for those tree learners.
+
+Use an isolated Python 3.12 environment for this optional experiment suite:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r experiments/requirements-trees.txt
+.venv/bin/python -m unittest experiments.test_trees experiments.test_revision
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_trees \
+  --datasets electricity bank occupancy tree_single tree_majority tree_noisy \
+    tree_drift tree_probabilities affine_probabilities logistic_probabilities \
+  --rounds 15000 --workers 3 --out experiments/out/trees/ht_screen
+
+MPLCONFIGDIR=.mplconfig .venv/bin/python -m experiments.report_trees
+```
+
+The first 10% of each stream initializes the models and input encodings. The
+next 10% selects hyperparameters; the remaining 80% measures prediction-before-
+update performance. All real streams retain their released temporal order.
+`--seeds 0 1 2 3 4` repeats synthetic streams, not the fixed real datasets.
+`--kind efdt` revisits splits, and `--kind hat` uses drift-adaptive trees with
+bootstrap sampling disabled. `--depths`, `--graces`, `--counts`, and
+`--families` control the search. Every changed protocol requires a new output
+folder; invocations with identical configuration and source code resume completed
+checkpoints. Use a fresh output folder when rerunning after code changes.
+
+`defensive_adaptive` and `ogb_adaptive` denote an additional evidence-scaled
+leaf-output heuristic for HT/EFDT. They do not denote the paper's strongly
+adaptive interval algorithm.
+
+The output stores every validation score, frozen selections, per-round forecasts,
+source snapshots, package versions, and final node counts. The report verifies
+metrics against the saved forecasts and checks that selection used validation
+loss. Parallel-run timings are exploratory; use one worker and repeated isolated
+finalist runs before making runtime claims. Synthetic standard errors describe
+seed variability, not independent repetitions of a real data stream.
+
+To time selected models after other experiment processes have finished:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MPLCONFIGDIR=.mplconfig \
+  .venv/bin/python -m experiments.benchmark_trees \
+  --dataset-dir experiments/out/trees/bands_repeats/bands_drift_seed0 \
+  --repeats 3 --out experiments/out/trees/report/isolated_timing.json
+```
+
+The benchmark replays the full stream and requires exact agreement with the
+stored forecasts. Its timer covers the evaluation suffix only.
+
+### Reduction and matched-readout diagnostics
+
+Use the same isolated tree environment for the following budgeted runners:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_mechanisms \
+  --out experiments/out/mechanisms/finite_v2 --minutes 60 --workers 3
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_matched_trees \
+  --out experiments/out/mechanisms/matched_v1 --minutes 60 --workers 3
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.replay_tree_regret
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.report_mechanisms
+MPLCONFIGDIR=.mplconfig .venv/bin/python -m experiments.plot_mechanisms
+```
+
+The budget is checked every 100 rounds. Completed fits and selected trajectories
+are saved atomically. Repeating the same command resumes completed work; changes
+to source or scientific settings require a new output directory. Both validation
+protocols in the matched-tree experiment are retained. All readouts use the
+same pre-update hard/soft signal convention, and each residual-trained variant uses its own
+forecast residual. Only residual training with the defensive readout is the
+original algorithm. The other crossed variants are heuristic ablations.
+
+The remaining follow-ups use the same frozen contexts and prefix-selection
+rules. The mixed stream cycles through deterministic majority, noisy affine
+probabilities, and fair coins; the evaluation cycle changes relevant coordinates.
+Models never receive the phase boundaries. Both direct squared and logistic
+controls also receive the dyadic interval wrapper.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_mechanisms --counts 5 100 \
+  --out experiments/out/mechanisms/finite_counts --minutes 60 --workers 3
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_followup --suite mixed \
+  --out experiments/out/mechanisms/mixed_reproduction --minutes 60 --workers 2
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_followup --suite trees \
+  --out experiments/out/mechanisms/tree_reproduction --minutes 60 --workers 2
+```
+
+The current mixed runner includes the later-added `dyadic_logistic` control.
+Historical results retain the first seven families in `mixed_v1` and that
+additional control in `mixed_logistic`, each with its own source snapshot.
+Use a new output folder when reproducing with current code. After all
+three synthetic suites have completed in a reproduction workspace, the
+full traces there can be audited and plotted with:
+
+```bash
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.report_followup
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.run_ogb_sensitivity
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.report_followup
+MPLCONFIGDIR=.mplconfig .venv/bin/python -m experiments.plot_followup
+```
+
+The audit deduplicates repeated one-copy controls across learner-count batches
+instead of treating them as extra seeds. After all experiment processes finish,
+`python -m experiments.benchmark_followup` times three exact replays per selected
+model using the same full-history timer. Its memory figures estimate retained
+Python/NumPy model state, not process RSS or external-library allocation peaks.
+
+The interval aggregator follows Algorithm 2 and the confidence reduction in
+[Gaillard, Stoltz, and van Erven (2014)](https://proceedings.mlr.press/v35/gaillard14.html).
+Strong adaptivity is a general-purpose idea, not unique to DB; see
+[Daniely, Gonen, and Shalev-Shwartz (2015)](https://proceedings.mlr.press/v37/daniely15.html).
+The logistic specialists optimize logistic loss while the aggregation rule uses
+the Brier-loss gradient. We use this as an adaptive empirical control, not as a
+claim of a new Brier-regret theorem for logistic regression.
+
+The OGB sensitivity diagnostic evaluates all already-declared stage rates and
+reports the fixed `log(N)/N` choice separately, without choosing a test-best
+rate. That choice is explicitly discussed after Theorem 1 of
+[Online Gradient Boosting](https://proceedings.neurips.cc/paper_files/paper/2015/file/0a1bf96b7165e962e90cb14648c9462d-Paper.pdf).
+The original prefix-selected table is preserved, including cases where a
+near-perfect prefix score at stage size 1 does not transfer to the test suffix.
+
+### Final schedule and adaptive-ensemble checks
+
+The controls replay the
+original selected adaptive models with specialist-state logging, shift every
+adaptive method's dyadic calendar by the same fixed 1024 rounds, and retain
+both original and reselected prefix parameters. A separate known-boundary
+logistic restart is explicitly a diagnostic, not a deployable baseline.
+
+The ensemble control puts independent complete OGB models inside the same
+dyadic forecast aggregator used for the direct controls. It tests N=20/100,
+retaining both prefix-selected and fixed-default stage rates. Vectorization
+shares feature values and batches oracle states; tests compare predictions and
+shrinkage states with independent copies of the original OGB implementation.
+
+These commands require the archived mixed-run selections from `mixed_v1` and
+`mixed_logistic`. Output source snapshots must match to resume an existing run;
+use new output folders after changing the runner or its dependencies.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_turnover --suite controls --workers 2 \
+  --out experiments/out/mechanisms/turnover_controls
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_turnover --suite ensembles --workers 2 \
+  --out experiments/out/mechanisms/turnover_ensembles
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.report_turnover
+MPLCONFIGDIR=.mplconfig .venv/bin/python -m experiments.plot_turnover
+# Run only after all experiment workers have exited:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.benchmark_turnover
+```
+
+The report verifies data/source/trace hashes, validation selection, original
+forecast replay, and losses recomputed from traces. Turnover summaries compare
+500 rounds on either side of the large reset; figure curves instead use trailing
+250-round windows. Bands and table errors are one standard error across five
+seeds. Calendar offsets, validation protocols, and OGB reference choices are
+reported separately, never selected using evaluation losses.
+
+### Classification boosters on the changing stream
+
+Run from the project root after generating the original mixed-stream manifests
+in `experiments/out/mechanisms/mixed_v1`. The runner verifies the contexts,
+labels, and phase boundaries against those manifests. It calls the same finite
+classification learners as the stationary experiments. It fits OSBoost, Online
+BBM, and AdaBoost.OL.W continuously from round one, with 100 stages and a
+20-stage sensitivity check, at both original horizons on seeds 10 through 14.
+For each ensemble size, OSBoost and BBM select their target advantage from
+0.025, 0.1, and 0.2 by first-cycle Brier loss; AdaBoost.OL.W has no such
+parameter. The models are neither restarted nor given phase boundaries.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.run_mixed_classifiers --workers 6
+MPLCONFIGDIR=.mplconfig .venv/bin/python -m experiments.report_mixed_classifiers
+```
+
+The report also uses the selected OGB traces from `turnover_ensembles`.
+Under `experiments/out/mechanisms/mixed_classifiers` it produces
+`report.md`, seedwise metrics, means and standard errors, paired differences
+against basic and adaptive DB, and a rolling Brier/classification-error plot.
+The primary endpoint is mean Brier loss over the entire second cycle;
+phase and first/last-500 results describe when differences arise. The three
+new baselines are the published boosters, not interval-restarted variants.
+
+The finite classification boosters batch their Hedge states by stage. Their
+importance weights depend on prefix votes computed before the round's weak
+learner updates. To compare each selected batched run with the original saved
+forecasts, rerun `experiments.run_mixed_classifiers` with `--verify-cached`.
+
+To reproduce the entire changing-stream timing table, wait for all training workers to exit, then run:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  .venv/bin/python -m experiments.benchmark_mixed_classifiers
+```
+
+This uses the same timer as `benchmark_turnover`: three sequential, full-stream
+replays per method on seed 10 at 30,000 rounds, timing all twelve methods in
+one process. It verifies every replayed forecast against the selected trace
+and writes all 36 durations,
+their per-method medians, and final state sizes to `mixed_classifiers/timing.json`
+under `experiments/out/mechanisms/`.

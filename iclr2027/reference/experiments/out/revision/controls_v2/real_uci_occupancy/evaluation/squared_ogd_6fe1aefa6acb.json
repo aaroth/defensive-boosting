@@ -1,0 +1,174 @@
+{
+  "chronological_blocks": [
+    {
+      "classification_error": 0.009726443768996961,
+      "end": 5757,
+      "mse": 0.007538865757917313,
+      "randomized_error": 0.01960131534835901,
+      "rounds": 1645,
+      "start": 4112
+    },
+    {
+      "classification_error": 0.00182370820668693,
+      "end": 7402,
+      "mse": 0.0012432506427433921,
+      "randomized_error": 0.0037946942562824943,
+      "rounds": 1645,
+      "start": 5757
+    },
+    {
+      "classification_error": 0.0,
+      "end": 9047,
+      "mse": 0.00019328824766023483,
+      "randomized_error": 0.004214734429431071,
+      "rounds": 1645,
+      "start": 7402
+    },
+    {
+      "classification_error": 0.004863221884498481,
+      "end": 10692,
+      "mse": 0.003254364846700533,
+      "randomized_error": 0.011881176943508286,
+      "rounds": 1645,
+      "start": 9047
+    },
+    {
+      "classification_error": 0.01276595744680851,
+      "end": 12337,
+      "mse": 0.009417010829907198,
+      "randomized_error": 0.024770336877986392,
+      "rounds": 1645,
+      "start": 10692
+    },
+    {
+      "classification_error": 0.01033434650455927,
+      "end": 13982,
+      "mse": 0.008404792403885147,
+      "randomized_error": 0.02219070754055929,
+      "rounds": 1645,
+      "start": 12337
+    },
+    {
+      "classification_error": 0.0,
+      "end": 15627,
+      "mse": 0.0007205268402073909,
+      "randomized_error": 0.006177973065706034,
+      "rounds": 1645,
+      "start": 13982
+    },
+    {
+      "classification_error": 0.0,
+      "end": 17272,
+      "mse": 0.0008398676149029768,
+      "randomized_error": 0.008657048135599588,
+      "rounds": 1645,
+      "start": 15627
+    },
+    {
+      "classification_error": 0.007907542579075427,
+      "end": 18916,
+      "mse": 0.005922733417869423,
+      "randomized_error": 0.014005513726374026,
+      "rounds": 1644,
+      "start": 17272
+    },
+    {
+      "classification_error": 0.004866180048661801,
+      "end": 20560,
+      "mse": 0.0037503917204396798,
+      "randomized_error": 0.011924113589913032,
+      "rounds": 1644,
+      "start": 18916
+    }
+  ],
+  "diagnostics": {
+    "reliability": [
+      {
+        "bin": 0,
+        "count": 13013,
+        "mean_prediction": 0.004117527873308327,
+        "positive_fraction": 0.00030738492276953815
+      },
+      {
+        "bin": 1,
+        "count": 86,
+        "mean_prediction": 0.14467837856440033,
+        "positive_fraction": 0.03488372093023256
+      },
+      {
+        "bin": 2,
+        "count": 49,
+        "mean_prediction": 0.24276682458227775,
+        "positive_fraction": 0.16326530612244897
+      },
+      {
+        "bin": 3,
+        "count": 36,
+        "mean_prediction": 0.3479406940478389,
+        "positive_fraction": 0.3611111111111111
+      },
+      {
+        "bin": 4,
+        "count": 26,
+        "mean_prediction": 0.4542827375083338,
+        "positive_fraction": 0.4230769230769231
+      },
+      {
+        "bin": 5,
+        "count": 28,
+        "mean_prediction": 0.5482918007050817,
+        "positive_fraction": 0.5714285714285714
+      },
+      {
+        "bin": 6,
+        "count": 34,
+        "mean_prediction": 0.6614396586963835,
+        "positive_fraction": 0.7352941176470589
+      },
+      {
+        "bin": 7,
+        "count": 41,
+        "mean_prediction": 0.7549486079365099,
+        "positive_fraction": 0.8292682926829268
+      },
+      {
+        "bin": 8,
+        "count": 63,
+        "mean_prediction": 0.8519361594103309,
+        "positive_fraction": 0.873015873015873
+      },
+      {
+        "bin": 9,
+        "count": 3072,
+        "mean_prediction": 0.9915953179435175,
+        "positive_fraction": 0.9964192708333334
+      }
+    ]
+  },
+  "elapsed_seconds": 0.1495599160000154,
+  "evaluation": {
+    "classification_error": 0.005228599221789883,
+    "mse": 0.004128423136243644,
+    "randomized_error": 0.012721731837351157,
+    "rounds": 16448
+  },
+  "evaluation_microseconds_per_round": 7.119979085603431,
+  "evaluation_timing_seconds": [
+    0.11710941600000524
+  ],
+  "id": "squared_ogd_6fe1aefa6acb",
+  "search_seconds": 0.031864417000008416,
+  "selection_group": "squared_ogd",
+  "specification": {
+    "family": "squared_ogd",
+    "radius": 10.0
+  },
+  "stream": "real_uci_occupancy",
+  "timing_note": "prediction/update plus common score logging; diagnostics excluded; exploratory timing",
+  "validation": {
+    "classification_error": 0.016536964980544747,
+    "mse": 0.014173716459150209,
+    "randomized_error": 0.025968781474632708,
+    "rounds": 2056
+  }
+}

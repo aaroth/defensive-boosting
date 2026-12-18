@@ -1,144 +1,127 @@
 # Defensive Boosting for Online Probabilistic Forecasting
 
-This repository contains the experiment code for **Defensive
-Boosting for Online Probabilistic Forecasting** by Georgy Noarov and Aaron
-Roth.  The implementation includes the Defensive Booster, its strongly
-adaptive variant, the comparison algorithms used in the paper, all synthetic
-generators, and loaders for the public real-data streams.
+Georgy Noarov and Aaron Roth, ICLR 2027.
+[Paper and reviews](https://openreview.net/forum?id=vBwRAh5nc2) |
+[ICLR release with extended results](https://github.com/aaroth/defensive-boosting/releases/tag/iclr2027) |
+[Earlier arXiv preprint](https://arxiv.org/abs/2608.13554)
 
-**Paper:** [Defensive Boosting for Online Probabilistic Forecasting](https://arxiv.org/abs/2608.13554)
-(arXiv:2608.13554).
+The [Defensive Booster](experiments/algorithms.py) combines one online
+learner for the weak class with two scalar learners. This repository includes
+the strongly adaptive variant, comparison methods, synthetic generators,
+and loaders for the real streams. The ICLR experiments use a different
+evaluation protocol from the preprint. See [ARXIV.md](ARXIV.md) for the
+original experiments and environment.
 
-The experiment pipeline does not redistribute datasets.  It downloads each
-public dataset from its original source, preserves the released order, and
-caches the raw and processed files locally under `experiments/data/`.
+## Rebuild the eight tables and six figures
 
-## Quick start
+From a checkout of the `iclr2027` tag or the expanded release ZIP, run
+these commands in its top-level directory. Use Python 3.12. No datasets,
+training, or network access are required after installation.
 
-The code supports Python 3.9 or later.  From a fresh clone:
-
-```bash
-git clone https://github.com/aaroth/defensive-boosting.git
-cd defensive-boosting
-python3 -m venv .venv
+```sh
+python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python -m pip install --no-deps -e .
-python -m unittest experiments.test_core experiments.test_adaptive experiments.test_regression
-python -m experiments.run --quick
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+python scripts/verify_revision_archive.py
+python iclr2027/render_revision.py
+python scripts/verify_revision_archive.py --tables
+python -m unittest discover -s experiments -t .
 ```
 
-The final command runs a small synthetic smoke test and writes its outputs to
-`experiments/out/quick/`.  It does not download real data.
+The renderer writes to `iclr2027/figures/final/`. It records the input
+hashes in `provenance.json`. The verifier checks the inputs, recomputes
+losses from saved scores and outcomes, and, with `--tables`, compares all
+eight generated LaTeX tables byte for byte with the paper. Plot rendering
+can depend on installed fonts. The paper uses PDF plots except for
+`recovery.png`. The numeric suffix in a method name, e.g. OGB-100, denotes
+the number of learners per ensemble.
 
-`requirements.txt` pins the package versions used for the reported results.
-`pyproject.toml` gives looser compatible ranges for development installations.
-
-## Reproduce the paper
-
-Run every reported experiment, verify the numerical outputs against the
-tracked reference aggregates, and update the paper figures with:
-
-```bash
-python scripts/reproduce_paper.py all
-```
-
-The full run evaluates 100-learner ensemble baselines over all streams and 20
-synthetic seeds.  Its runtime is hardware- and network-dependent; the ensemble
-baselines dominate the computation.  Results are written below
-`experiments/out/paper/`, while downloaded datasets are cached below
-`experiments/data/`.
-
-Each experiment family can also be run independently:
-
-```bash
-python scripts/reproduce_paper.py synthetic
-python scripts/reproduce_paper.py sweep
-python scripts/reproduce_paper.py real
-python scripts/reproduce_paper.py adaptive-real
-python scripts/reproduce_paper.py drift
-python scripts/reproduce_paper.py regression
-python scripts/reproduce_paper.py sensitivity
-```
-
-The targets correspond to the paper as follows:
-
-| Target | Paper results |
+| Paper result | Generated files |
 | --- | --- |
-| `synthetic` | Main complementary-regime and hard-core diagnostics; complete synthetic appendix |
-| `sweep` | Ensemble-size comparison on the binary aggregation stream |
-| `real` | Four naturally ordered binary streams and the classification row of the introductory summary figure |
-| `adaptive-real` | Strongly adaptive comparison on the four real streams |
-| `drift` | INSECTS controlled-drift results and local hard-core diagnostics |
-| `regression` | Three chronological bounded-regression streams and the regression row of the introductory summary figure |
-| `sensitivity` | One-at-a-time checks over 16-fold parameter ranges on the binary aggregation, Electricity, and Occupancy streams |
+| Stationary streams and ensemble sizes | `finite_table.tex`, `finite_full_table.tex`, `counts.pdf` |
+| Changing stream and timing | `mixed_classifier_table.tex`, `mixed_table.tex`, `mixed.pdf`, `recovery.png` |
+| Local hard-core witnesses and interval resets | `local_witnesses.pdf`, `turnover.pdf` |
+| Real classification streams | `threshold_table.tex`, `real_table.tex`, `real_blocks_table.tex`, `reliability.pdf` |
+| Bounded regression | `regression_table.tex` |
 
-By default, the script runs the unit tests, compares each `aggregate.json`
-with the corresponding file in `experiments/reference/`, and copies the
-regenerated paper plots into `figures/`.  Use `--no-verify`
-to skip the numerical check, `--no-sync` to leave the checked-in figures
-unchanged, or `--dry-run` to print the exact commands without running them.
-Running either `real` or `regression` rebuilds the complete two-row
-introductory figure, using the newly generated aggregate for that target and
-the tracked reference aggregate for the other row.
+The Git checkout includes the rendering inputs and six real-data configurations
+under `iclr2027/reference/`. The verifier checks 40 compact traces and 80
+scored intervals. The **[standalone ZIP](https://github.com/aaroth/defensive-boosting/releases/download/iclr2027/defensive-boosting-iclr2027.zip)**
+contains the same code but replaces that subset with the full collection
+of archived records under `experiments/out/`. Its `MANIFEST.sha256` covers
+the packaged files. Its verifier checks 115 traces and 530 intervals.
+`ARCHIVE_CONTENTS.json` lists retained arrays, scored intervals, and the
+original and compact file hashes. Not every original trace is included.
+The validation and evaluation summaries are retained, including sensitivity
+checks. Source snapshots reflect the code at training time. Neither version
+ships raw datasets or feature matrices.
 
-For a direct invocation of the underlying runner, use:
+## Train from scratch
 
-```bash
-python -m experiments.run --help
+First try a short synthetic run. Each launcher command below prints the jobs;
+omit `--execute` for a dry run. Use a new directory **outside** this checkout.
+The launcher copies the experiment modules there so it will not overwrite
+the saved results. The smoke run checks the pipeline, not paper accuracy.
+
+```sh
+python scripts/reproduce_revision.py --suite smoke --workdir ../db-smoke --execute
 ```
 
-The full algorithm definitions, hyperparameter conventions, stream
-constructions, and individual commands are documented in
-[`experiments/README.md`](experiments/README.md).
+For the paper runs, use the *same* work directory across suites. These
+commands are much slower than rendering from saved results. The real suite
+downloads public datasets and keeps them under the work directory. The
+tree diagnostics are separate from the table and figure inputs. Run timings
+last, with no other jobs running.
 
-## Outputs and provenance
+```sh
+python scripts/reproduce_revision.py --suite stationary --workdir ../db-run --execute
+python scripts/reproduce_revision.py --suite mixed --workdir ../db-run --execute
+python scripts/reproduce_revision.py --suite real --workdir ../db-run --execute
+python scripts/reproduce_revision.py --suite trees --workdir ../db-run --execute
+python scripts/reproduce_revision.py --suite timings --workdir ../db-run --execute
+python iclr2027/render_revision.py --workdir ../db-run
+```
 
-Every run directory contains:
+The last command redraws the paper using newly trained models, including
+new machine-dependent timings. It replaces local renderings, not the saved
+inputs. Rerun the renderer without `--workdir` to restore the paper tables.
+The published timings are medians over three isolated replays of seed 10
+on 30,000 rounds. They include predicting, updating, and recording the
+forecast, not preprocessing. Retained model size is not peak memory.
 
-- `run_config.json`: all command-line parameters;
-- `environment.json`: the git commit, Python version, platform, and dependency versions;
-- `summary.csv`: one row per dataset, algorithm, and seed;
-- `aggregate.json`: means and standard errors;
-- `traces.npz`: per-round predictions and diagnostics;
-- `plots/`: cumulative performance and certificate plots;
-- `README.md`: a generated numerical summary.
+The default is one worker. `--workers` sets parallelism for the synthetic
+runners. For the budgeted fits, `--minutes` sets a time budget per training
+stage, not for the entire suite. If interrupted, repeat with the same code,
+parameters and directory. For a different code version use a new workspace.
+See [experiments/README.md](experiments/README.md) for individual runners.
 
-Runtime values depend on hardware and are excluded from reference-result
-comparisons.  All predictive metrics are checked with a small floating-point
-tolerance.  The real streams are never shuffled, and feature standardization
-uses only contexts observed before the current round.
+## Protocol and interpretation
 
-## Repository layout
+Every method predicts before seeing the current label. On stationary
+synthetic and real streams, the first 10% of rounds initialize the learners;
+the next 10% select hyperparameters by average squared loss. We score the
+last 80%, with continued online updates. For the changing stream, we select
+during the first cycle after the first T/30 rounds and score the second.
+We do not shuffle real data. Standard errors describe variation across
+synthetic seeds, not independent repetitions of a real stream.
 
-- `experiments/algorithms.py`: Defensive Booster and comparison algorithms.
-- `experiments/weak_learners.py`: online weak-class oracles.
-- `experiments/streams.py`: controlled synthetic streams.
-- `experiments/real_streams.py`: public dataset downloaders and online preprocessing.
-- `experiments/regression_streams.py`: chronological bounded-regression loaders.
-- `experiments/run.py`: experiment runner and output generation.
-- `experiments/run_regression.py`: regression comparison and plotting.
-- `scripts/reproduce_paper.py`: exact paper-level orchestration.
-- `scripts/check_results.py`: reference-result comparison.
-- `experiments/reference/`: aggregate metrics from the reported runs.
+The experiments are exploratory. Direct predictors can be strong:
+on Electricity and Occupancy, fitting logistic or squared-loss regression
+to the threshold rules beats every booster in that comparison. The
+shallow-tree experiments test a heuristic and do not assume that trees
+satisfy the paper's regret guarantee.
 
-## License and citation
-
-The code is released under the MIT License.  If you use this repository,
-please cite the accompanying paper:
+## Citation
 
 ```bibtex
-@misc{noarov2026defensive,
-  title         = {Defensive Boosting for Online Probabilistic Forecasting},
-  author        = {Georgy Noarov and Aaron Roth},
-  year          = {2026},
-  eprint        = {2608.13554},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.LG},
-  url           = {https://arxiv.org/abs/2608.13554}
+@inproceedings{noarovroth2027defensive,
+  title     = {Defensive Boosting for Online Probabilistic Forecasting},
+  author    = {Georgy Noarov and Aaron Roth},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=vBwRAh5nc2}
 }
 ```
 
-Machine-readable citation metadata is provided in
-[`CITATION.cff`](CITATION.cff).
+The code is released under the [MIT License](LICENSE).

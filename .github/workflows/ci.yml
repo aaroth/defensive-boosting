@@ -11,11 +11,15 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.12"
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Unit tests
-        run: python -m unittest experiments.test_core experiments.test_adaptive experiments.test_regression
+        run: python -m unittest discover -s experiments -t .
+      - name: Regenerate all figures and compare the eight tables to the paper
+        run: |
+          python iclr2027/render_revision.py
+          python scripts/verify_revision_archive.py --tables
       - name: Synthetic smoke test
-        run: python -m experiments.run --quick --no-plots --no-progress --out experiments/out/ci
+        run: python scripts/reproduce_revision.py --suite smoke --workdir "$RUNNER_TEMP/db-smoke" --execute

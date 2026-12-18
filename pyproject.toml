@@ -4,16 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "defensive-boosting"
-version = "0.1.0"
+version = "1.0.0"
 description = "Reproducible experiments for Defensive Boosting for Online Probabilistic Forecasting"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 license = {file = "LICENSE"}
 authors = [
   {name = "Georgy Noarov"},
   {name = "Aaron Roth"},
 ]
 dependencies = [
+  "river>=0.26,<0.27",
   "numpy>=2.0,<3",
   "pandas>=2.2,<3",
   "scipy>=1.13,<2",

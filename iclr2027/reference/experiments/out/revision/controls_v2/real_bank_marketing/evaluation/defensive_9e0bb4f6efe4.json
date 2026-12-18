@@ -1,0 +1,182 @@
+{
+  "chronological_blocks": [
+    {
+      "classification_error": 0.04308252427184466,
+      "end": 11533,
+      "mse": 0.04312442635746396,
+      "randomized_error": 0.08434541957284919,
+      "rounds": 3296,
+      "start": 8237
+    },
+    {
+      "classification_error": 0.0582701062215478,
+      "end": 14828,
+      "mse": 0.056199068398127904,
+      "randomized_error": 0.11071018465876749,
+      "rounds": 3295,
+      "start": 11533
+    },
+    {
+      "classification_error": 0.06342943854324734,
+      "end": 18123,
+      "mse": 0.061417275303765805,
+      "randomized_error": 0.12123110322304394,
+      "rounds": 3295,
+      "start": 14828
+    },
+    {
+      "classification_error": 0.06403641881638847,
+      "end": 21418,
+      "mse": 0.0612370915930177,
+      "randomized_error": 0.1213493569411925,
+      "rounds": 3295,
+      "start": 18123
+    },
+    {
+      "classification_error": 0.05311077389984825,
+      "end": 24713,
+      "mse": 0.046540658448520074,
+      "randomized_error": 0.09211489232124608,
+      "rounds": 3295,
+      "start": 21418
+    },
+    {
+      "classification_error": 0.08588770864946889,
+      "end": 28008,
+      "mse": 0.06990882816223583,
+      "randomized_error": 0.13707706755057136,
+      "rounds": 3295,
+      "start": 24713
+    },
+    {
+      "classification_error": 0.16267071320182094,
+      "end": 31303,
+      "mse": 0.12221719746398486,
+      "randomized_error": 0.24514472543617213,
+      "rounds": 3295,
+      "start": 28008
+    },
+    {
+      "classification_error": 0.06798179059180577,
+      "end": 34598,
+      "mse": 0.06409900828943463,
+      "randomized_error": 0.1271366352586421,
+      "rounds": 3295,
+      "start": 31303
+    },
+    {
+      "classification_error": 0.24127465857359637,
+      "end": 37893,
+      "mse": 0.16758690551188343,
+      "randomized_error": 0.3329210092922139,
+      "rounds": 3295,
+      "start": 34598
+    },
+    {
+      "classification_error": 0.365402124430956,
+      "end": 41188,
+      "mse": 0.2238346847347066,
+      "randomized_error": 0.4498349117749286,
+      "rounds": 3295,
+      "start": 37893
+    }
+  ],
+  "diagnostics": {
+    "reliability": [
+      {
+        "bin": 0,
+        "count": 19572,
+        "mean_prediction": 0.03812607795177665,
+        "positive_fraction": 0.05191089311260985
+      },
+      {
+        "bin": 1,
+        "count": 6494,
+        "mean_prediction": 0.13574585527144023,
+        "positive_fraction": 0.08746535263319988
+      },
+      {
+        "bin": 2,
+        "count": 1391,
+        "mean_prediction": 0.24966462576419346,
+        "positive_fraction": 0.22214234363767074
+      },
+      {
+        "bin": 3,
+        "count": 2788,
+        "mean_prediction": 0.35437408017592603,
+        "positive_fraction": 0.35365853658536583
+      },
+      {
+        "bin": 4,
+        "count": 1610,
+        "mean_prediction": 0.4378509947648765,
+        "positive_fraction": 0.4652173913043478
+      },
+      {
+        "bin": 5,
+        "count": 522,
+        "mean_prediction": 0.5426788960129885,
+        "positive_fraction": 0.6168582375478927
+      },
+      {
+        "bin": 6,
+        "count": 264,
+        "mean_prediction": 0.6430433114332423,
+        "positive_fraction": 0.7121212121212122
+      },
+      {
+        "bin": 7,
+        "count": 188,
+        "mean_prediction": 0.7508239481892602,
+        "positive_fraction": 0.7446808510638298
+      },
+      {
+        "bin": 8,
+        "count": 100,
+        "mean_prediction": 0.8425789879142601,
+        "positive_fraction": 0.84
+      },
+      {
+        "bin": 9,
+        "count": 22,
+        "mean_prediction": 0.9310055979630897,
+        "positive_fraction": 0.8636363636363636
+      }
+    ],
+    "root": {
+      "boundary_fraction": 0.1376589481351097,
+      "differs_from_clipped_root_fraction": 0.0,
+      "interior_fraction": 0.8623410518648903,
+      "positive_slope_fraction": 0.0,
+      "rounds": 32951,
+      "zero_function_fraction": 0.0,
+      "zero_slope_fraction": 0.0
+    }
+  },
+  "elapsed_seconds": 0.4885202080000006,
+  "evaluation": {
+    "classification_error": 0.12051227580346575,
+    "mse": 0.09161504278393393,
+    "randomized_error": 0.18218356131186295,
+    "rounds": 32951
+  },
+  "evaluation_microseconds_per_round": 11.880941883402633,
+  "evaluation_timing_seconds": [
+    0.39148891600000013
+  ],
+  "id": "defensive_9e0bb4f6efe4",
+  "search_seconds": 0.101149834000001,
+  "selection_group": "defensive",
+  "specification": {
+    "family": "defensive"
+  },
+  "stream": "real_bank_marketing",
+  "timing_note": "prediction/update plus common score logging; diagnostics excluded; exploratory timing",
+  "validation": {
+    "classification_error": 0.03520271910657927,
+    "mse": 0.03635697007103363,
+    "randomized_error": 0.07140061844154631,
+    "rounds": 4119
+  }
+}

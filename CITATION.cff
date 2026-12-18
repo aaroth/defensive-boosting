@@ -9,5 +9,16 @@ authors:
     given-names: Aaron
 repository-code: "https://github.com/aaroth/defensive-boosting"
 license: MIT
-version: 0.1.0
-date-released: 2026-07-31
+version: 1.0.0
+url: "https://github.com/aaroth/defensive-boosting/releases/tag/iclr2027"
+preferred-citation:
+  type: conference-paper
+  title: "Defensive Boosting for Online Probabilistic Forecasting"
+  authors:
+    - family-names: Noarov
+      given-names: Georgy
+    - family-names: Roth
+      given-names: Aaron
+  collection-title: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=vBwRAh5nc2"

@@ -1,0 +1,182 @@
+{
+  "chronological_blocks": [
+    {
+      "classification_error": 0.2809668373849969,
+      "end": 151027,
+      "mse": 0.191804341043065,
+      "randomized_error": 0.3833644757357292,
+      "rounds": 43151,
+      "start": 107876
+    },
+    {
+      "classification_error": 0.3047901555004519,
+      "end": 194178,
+      "mse": 0.2030754223040643,
+      "randomized_error": 0.405241702362637,
+      "rounds": 43151,
+      "start": 151027
+    },
+    {
+      "classification_error": 0.3658779634307432,
+      "end": 237329,
+      "mse": 0.22257621954485657,
+      "randomized_error": 0.44562656710468224,
+      "rounds": 43151,
+      "start": 194178
+    },
+    {
+      "classification_error": 0.3395286320131631,
+      "end": 280480,
+      "mse": 0.2115126911272109,
+      "randomized_error": 0.42248454929274826,
+      "rounds": 43151,
+      "start": 237329
+    },
+    {
+      "classification_error": 0.36244814720400453,
+      "end": 323631,
+      "mse": 0.21554360840906875,
+      "randomized_error": 0.43136277498868936,
+      "rounds": 43151,
+      "start": 280480
+    },
+    {
+      "classification_error": 0.33846260805079836,
+      "end": 366782,
+      "mse": 0.20904089817640428,
+      "randomized_error": 0.41785680513871387,
+      "rounds": 43151,
+      "start": 323631
+    },
+    {
+      "classification_error": 0.34117401682463905,
+      "end": 409933,
+      "mse": 0.21073620985072195,
+      "randomized_error": 0.4209372473082697,
+      "rounds": 43151,
+      "start": 366782
+    },
+    {
+      "classification_error": 0.3640556199304751,
+      "end": 453083,
+      "mse": 0.224246108384242,
+      "randomized_error": 0.44870830960384456,
+      "rounds": 43150,
+      "start": 409933
+    },
+    {
+      "classification_error": 0.34797219003476243,
+      "end": 496233,
+      "mse": 0.21261555894793865,
+      "randomized_error": 0.4251850853699518,
+      "rounds": 43150,
+      "start": 453083
+    },
+    {
+      "classification_error": 0.34280417149478565,
+      "end": 539383,
+      "mse": 0.21024763892125312,
+      "randomized_error": 0.4205826480541981,
+      "rounds": 43150,
+      "start": 496233
+    }
+  ],
+  "diagnostics": {
+    "reliability": [
+      {
+        "bin": 0,
+        "count": 4847,
+        "mean_prediction": 0.05343530901697729,
+        "positive_fraction": 0.12791417371570044
+      },
+      {
+        "bin": 1,
+        "count": 20341,
+        "mean_prediction": 0.1615431600743222,
+        "positive_fraction": 0.17231207905216067
+      },
+      {
+        "bin": 2,
+        "count": 57502,
+        "mean_prediction": 0.2560692425108968,
+        "positive_fraction": 0.2466001182567563
+      },
+      {
+        "bin": 3,
+        "count": 88995,
+        "mean_prediction": 0.3517069749084944,
+        "positive_fraction": 0.3472217540311253
+      },
+      {
+        "bin": 4,
+        "count": 93793,
+        "mean_prediction": 0.44942501137195834,
+        "positive_fraction": 0.44729350804431034
+      },
+      {
+        "bin": 5,
+        "count": 71758,
+        "mean_prediction": 0.5460903636165853,
+        "positive_fraction": 0.5476741269266144
+      },
+      {
+        "bin": 6,
+        "count": 41073,
+        "mean_prediction": 0.6449581361807146,
+        "positive_fraction": 0.6583887225184428
+      },
+      {
+        "bin": 7,
+        "count": 22514,
+        "mean_prediction": 0.7450577095092485,
+        "positive_fraction": 0.7565070622723639
+      },
+      {
+        "bin": 8,
+        "count": 15026,
+        "mean_prediction": 0.8483702351199132,
+        "positive_fraction": 0.8637694662584853
+      },
+      {
+        "bin": 9,
+        "count": 15658,
+        "mean_prediction": 0.9635733720132873,
+        "positive_fraction": 0.9347937156724997
+      }
+    ],
+    "root": {
+      "boundary_fraction": 0.014370566410278396,
+      "differs_from_clipped_root_fraction": 0.0,
+      "interior_fraction": 0.9856294335897215,
+      "positive_slope_fraction": 0.0,
+      "rounds": 431507,
+      "zero_function_fraction": 0.0,
+      "zero_slope_fraction": 0.0
+    }
+  },
+  "elapsed_seconds": 6.581090707999991,
+  "evaluation": {
+    "classification_error": 0.33880794517817786,
+    "mse": 0.21113983794556354,
+    "randomized_error": 0.42213495144255564,
+    "rounds": 431507
+  },
+  "evaluation_microseconds_per_round": 12.281508661504905,
+  "evaluation_timing_seconds": [
+    5.299556957999997
+  ],
+  "id": "defensive_9e0bb4f6efe4",
+  "search_seconds": 1.2957632919999966,
+  "selection_group": "defensive",
+  "specification": {
+    "family": "defensive"
+  },
+  "stream": "real_moa_airlines",
+  "timing_note": "prediction/update plus common score logging; diagnostics excluded; exploratory timing",
+  "validation": {
+    "classification_error": 0.31614075419926585,
+    "mse": 0.2061487218548572,
+    "randomized_error": 0.41162630816262397,
+    "rounds": 53938
+  }
+}

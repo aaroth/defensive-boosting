@@ -1,0 +1,258 @@
+{
+  "classification_implementation": "batched finite Hedge",
+  "comparison_results": [
+    {
+      "final_state_bytes": [
+        24758,
+        24638,
+        24518
+      ],
+      "group": "adaptive_defensive",
+      "microseconds_per_round": 72.61704720052269,
+      "seconds": [
+        2.178511416015681,
+        2.182515666994732,
+        2.164205082983244
+      ],
+      "source": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/adaptive_defensive_e8396ef6f518.json",
+      "specification": {
+        "family": "adaptive_defensive"
+      }
+    },
+    {
+      "final_state_bytes": [
+        3382,
+        3334,
+        3286
+      ],
+      "group": "defensive",
+      "microseconds_per_round": 11.512986101054898,
+      "seconds": [
+        0.3513123749871738,
+        0.3453895830316469,
+        0.3396487090503797
+      ],
+      "source": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/defensive_9e0bb4f6efe4.json",
+      "specification": {
+        "family": "defensive"
+      }
+    },
+    {
+      "final_state_bytes": [
+        11046,
+        11030,
+        11014
+      ],
+      "group": "dyadic_squared",
+      "microseconds_per_round": 30.98551806760952,
+      "seconds": [
+        0.9229992919717915,
+        0.9295655420282856,
+        0.9296142910025083
+      ],
+      "source": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/dyadic_squared_256b212cd1ae.json",
+      "specification": {
+        "family": "dyadic_squared",
+        "parameter": 1.0
+      }
+    },
+    {
+      "final_state_bytes": [
+        1960,
+        1952,
+        1944
+      ],
+      "group": "logistic",
+      "microseconds_per_round": 4.857641668058932,
+      "seconds": [
+        0.14572925004176795,
+        0.14615666697500274,
+        0.1454482909757644
+      ],
+      "source": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/logistic_31d5e6000b36.json",
+      "specification": {
+        "family": "logistic",
+        "parameter": 0.3
+      }
+    },
+    {
+      "final_state_bytes": [
+        18724,
+        18708,
+        18692
+      ],
+      "group": "dyadic_logistic",
+      "microseconds_per_round": 27.361395832849666,
+      "seconds": [
+        0.82084187498549,
+        0.8745750410016626,
+        0.8101542079821229
+      ],
+      "source": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed10/evaluation/dyadic_logistic_4b17e6da8f0f.json",
+      "specification": {
+        "family": "dyadic_logistic",
+        "parameter": 0.1
+      }
+    },
+    {
+      "final_state_bytes": [
+        1591114,
+        1591098,
+        1591082
+      ],
+      "group": "dyadic_ogb_N100",
+      "microseconds_per_round": 1064.8552763663854,
+      "seconds": [
+        31.89357212500181,
+        31.995277750014793,
+        31.94565829099156
+      ],
+      "source": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/dyadic_ogb_41f169f86c1c.json",
+      "specification": {
+        "N": 100,
+        "eta": 0.04605170185988092,
+        "family": "dyadic_ogb",
+        "group": "dyadic_ogb_N100"
+      }
+    },
+    {
+      "final_state_bytes": [
+        321306,
+        321290,
+        321274
+      ],
+      "group": "dyadic_ogb_N20",
+      "microseconds_per_round": 256.15134306717664,
+      "seconds": [
+        7.5643602079944685,
+        7.684540292015299,
+        7.914275541959796
+      ],
+      "source": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/dyadic_ogb_d6664ac2f31a.json",
+      "specification": {
+        "N": 20,
+        "eta": 0.14978661367769955,
+        "family": "dyadic_ogb",
+        "group": "dyadic_ogb_N20"
+      }
+    },
+    {
+      "final_state_bytes": [
+        100245,
+        100237,
+        100229
+      ],
+      "group": "ogb_N100",
+      "microseconds_per_round": 96.65872083472398,
+      "seconds": [
+        2.9818773749866523,
+        2.89834862499265,
+        2.8997616250417195
+      ],
+      "source": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/ogb_39572b691b3b.json",
+      "specification": {
+        "N": 100,
+        "eta": 0.18420680743952367,
+        "family": "ogb",
+        "group": "ogb_N100"
+      }
+    },
+    {
+      "final_state_bytes": [
+        20861,
+        20853,
+        20845
+      ],
+      "group": "ogb_N20",
+      "microseconds_per_round": 32.95831806608476,
+      "seconds": [
+        0.9647050829953514,
+        0.9887495419825427,
+        1.2957363339955918
+      ],
+      "source": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/ogb_912b3daa50df.json",
+      "specification": {
+        "N": 20,
+        "eta": 0.14978661367769955,
+        "family": "ogb",
+        "group": "ogb_N20"
+      }
+    }
+  ],
+  "data_sha256": "3639ab1d79d61889690d71b18e2467860f170ecdd2ccac278707de23d189a085",
+  "machine": "arm64",
+  "numpy": "2.5.4",
+  "python": "3.12.14",
+  "repeats": 3,
+  "results": [
+    {
+      "final_state_bytes": [
+        99454,
+        99446,
+        99438
+      ],
+      "group": "osboost",
+      "microseconds_per_round": 65.7122833324441,
+      "seconds": [
+        1.9713684999733232,
+        1.9617275419877842,
+        1.9952713749953546
+      ],
+      "source": "experiments/out/mechanisms/mixed_classifiers/mixed_T30000_seed10/osboost_100/result.json",
+      "specification": {
+        "N": 100,
+        "family": "osboost",
+        "gamma": 0.2
+      },
+      "test_brier": 0.20970522041777978
+    },
+    {
+      "final_state_bytes": [
+        181223,
+        181215,
+        181207
+      ],
+      "group": "bbm",
+      "microseconds_per_round": 65.1058500011762,
+      "seconds": [
+        1.937103041971568,
+        1.953175500035286,
+        1.964621333987452
+      ],
+      "source": "experiments/out/mechanisms/mixed_classifiers/mixed_T30000_seed10/bbm_100/result.json",
+      "specification": {
+        "N": 100,
+        "family": "bbm",
+        "gamma": 0.025
+      },
+      "test_brier": 0.37129192051471843
+    },
+    {
+      "final_state_bytes": [
+        100241,
+        100233,
+        100225
+      ],
+      "group": "adaboost_ol",
+      "microseconds_per_round": 74.23500276636332,
+      "seconds": [
+        2.216657708049752,
+        2.2516624580021016,
+        2.2270500829908997
+      ],
+      "source": "experiments/out/mechanisms/mixed_classifiers/mixed_T30000_seed10/adaboost_ol_100/result.json",
+      "specification": {
+        "N": 100,
+        "family": "adaboost_ol"
+      },
+      "test_brier": 0.3391393938520232
+    }
+  ],
+  "rounds": 30000,
+  "seed": 10,
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  }
+}

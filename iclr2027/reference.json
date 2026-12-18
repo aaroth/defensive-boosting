@@ -1,0 +1,882 @@
+{
+  "inputs": {
+    "experiments/out/mechanisms/mixed_classifiers/recovery_curves.json": "ba3183a9565a5f86fedafe96c917d645f6a49be31b18568909d6bf9b73fbcad7",
+    "experiments/out/mechanisms/mixed_classifiers/seed_metrics.csv": "ec20842cc9e02598ea6ce57ebbe2a4a48c9ba9320e5574c0f38f1877e00413d8",
+    "experiments/out/mechanisms/mixed_classifiers/timing.json": "f815e211c3719a083e918f6290618b0ebaa7cec5b2a15fb7c4c5a28e2739a573",
+    "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed10/evaluation/dyadic_logistic_4b17e6da8f0f.npz": "005e4a2bc8836b9f2334383dcdddffaf89e5817565dee2086f5caf1c5d85b91d",
+    "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed11/evaluation/dyadic_logistic_4b17e6da8f0f.npz": "a11ea9f2089049a62d3ee08d8aaee3f04b800fdd4da4aabcb6f02e9d98189cb8",
+    "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed12/evaluation/dyadic_logistic_4b17e6da8f0f.npz": "4ff378c377dde07c52c60cf16d79dc3d1ae4fc17f20992f363b6653d44416099",
+    "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed13/evaluation/dyadic_logistic_4b17e6da8f0f.npz": "45125119c91b7d79c05920bed9164548e3d67788e826d3d085351fcfb4b755c0",
+    "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed14/evaluation/dyadic_logistic_4b17e6da8f0f.npz": "330eb91e3ea6e81682187ca3c12950b864c96bf08a0a54a4f2bace54ce7a3034",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/adaptive_defensive_e8396ef6f518.npz": "0f3d85e50bc69659752f881302162268643f790fc9d32a252d9817bb90b4f79e",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/defensive_9e0bb4f6efe4.npz": "0f07c7aebc79d6616be584a0380807b6981f77f2c4fb28388b1a247e2a522a48",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed11/evaluation/adaptive_defensive_e8396ef6f518.npz": "de21f44e07cbbfd679e87b401ed1d0dedcac2e8d0b50d3fd9c119fb0c7353590",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed11/evaluation/defensive_9e0bb4f6efe4.npz": "f6eaa65074b20188013967b664b5bf387459555415857c11b7b902321519fac7",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed12/evaluation/adaptive_defensive_e8396ef6f518.npz": "0c99780e96d6713a3891f6a583e077c12ac9d25bd1d39816023a665aa8979c99",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed12/evaluation/defensive_9e0bb4f6efe4.npz": "91a5dab0752db401d91f6e9c03607fcd7a2e9a45b626d69d830073aea5502d78",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed13/evaluation/adaptive_defensive_e8396ef6f518.npz": "b730d732ad565f29bbe15025ad173dab4768bf4ff823f8616047afb2eedf6739",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed13/evaluation/defensive_9e0bb4f6efe4.npz": "37863df90bee2e72a0a7fd26a4bd83d6be021e0aaec0db8cf105c5a91886e20a",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed14/evaluation/adaptive_defensive_e8396ef6f518.npz": "a334e0f73cbaa56523db24f7fc4c97d96294db67c1966491a6572cbbdf1899fa",
+    "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed14/evaluation/defensive_9e0bb4f6efe4.npz": "49425dd9124c34e5216c31054f8a75d37ef4e3cf9aa5f127f99387bc7db5f76b",
+    "experiments/out/mechanisms/report/all_finite.json": "d5dd14501d5742d163351274736c62858e3746d4fae0b12b4a637d5f62795102",
+    "experiments/out/mechanisms/report/mixed.json": "e12e760421e8c70ca5a1b97658e1623b5f705c74fcfd0f84f23a40a5f46b993a",
+    "experiments/out/mechanisms/report/ogb_rates.json": "584a4818594731a1a2ad07fe3adef3b1a2725517c5b7ad095b2e2af7d56a97d3",
+    "experiments/out/mechanisms/report/turnover.json": "6792294cde85346408a5689afbce7a1461cf8e878cf64841f2a04053dde27a14",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/adaptive_defensive_4f6fc7da1282.npz": "0f3d85e50bc69659752f881302162268643f790fc9d32a252d9817bb90b4f79e",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/adaptive_defensive_74ea8749bd00.npz": "4cba3b5cfab43e9de02cbf6a1de2711737b070d2b0304bddac3a67cfd06cb34a",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/dyadic_logistic_1f6407507c0c.npz": "005e4a2bc8836b9f2334383dcdddffaf89e5817565dee2086f5caf1c5d85b91d",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/dyadic_logistic_fd237b5ca4ec.npz": "55a9ace37ae505cc859cc9b7857a0e994de586baa84a0c1c9f5d9dc7ce1ca00c",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/adaptive_defensive_4f6fc7da1282.npz": "de21f44e07cbbfd679e87b401ed1d0dedcac2e8d0b50d3fd9c119fb0c7353590",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/adaptive_defensive_74ea8749bd00.npz": "04a24e2cdface49d959301a73eef3cd55383887c5bfbf83fdec436a41d711887",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/dyadic_logistic_1f6407507c0c.npz": "a11ea9f2089049a62d3ee08d8aaee3f04b800fdd4da4aabcb6f02e9d98189cb8",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/dyadic_logistic_fd237b5ca4ec.npz": "d2838f1c40afec9810b463baddc132fb6dda4505aa6cab5577ee4d80a382dfbf",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/adaptive_defensive_4f6fc7da1282.npz": "0c99780e96d6713a3891f6a583e077c12ac9d25bd1d39816023a665aa8979c99",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/adaptive_defensive_74ea8749bd00.npz": "609e86ff0e6968edb7cf1ed2b192195a424cf8c8a6c9d1e7f0ec9b05f845059a",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/dyadic_logistic_1f6407507c0c.npz": "4ff378c377dde07c52c60cf16d79dc3d1ae4fc17f20992f363b6653d44416099",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/dyadic_logistic_fd237b5ca4ec.npz": "4bda6217d55da56f484a8ca267ae95e3f9809c287708e3da26ef6a12c3ff1d91",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/adaptive_defensive_4f6fc7da1282.npz": "b730d732ad565f29bbe15025ad173dab4768bf4ff823f8616047afb2eedf6739",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/adaptive_defensive_74ea8749bd00.npz": "e0d73d9bdbf351364db323206958232d9e6a35827bb478d6cd1c9db355f85662",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/dyadic_logistic_1f6407507c0c.npz": "45125119c91b7d79c05920bed9164548e3d67788e826d3d085351fcfb4b755c0",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/dyadic_logistic_fd237b5ca4ec.npz": "de2c62aa3ec3087385b50f3c0de76efb7640a4a3d885bec5d3c367bc7c1212a3",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/adaptive_defensive_4f6fc7da1282.npz": "a334e0f73cbaa56523db24f7fc4c97d96294db67c1966491a6572cbbdf1899fa",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/adaptive_defensive_74ea8749bd00.npz": "730ae5866c890a3724ba6f39250ae8a70cb04a0a29617f0be5227305cc07daff",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/dyadic_logistic_1f6407507c0c.npz": "330eb91e3ea6e81682187ca3c12950b864c96bf08a0a54a4f2bace54ce7a3034",
+    "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/dyadic_logistic_fd237b5ca4ec.npz": "8c60a36e4fc146a9ddaf1e135625a92fe661fa3be2d5ed9daac3656ebf604de1",
+    "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/dyadic_ogb_41f169f86c1c.npz": "8cef57bd38880667fa7e1a1b4b38428decbb47547c1cde7870dc231979a53939",
+    "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed11/evaluation/dyadic_ogb_41f169f86c1c.npz": "35c65a67dc03854ca927789630e29d7bcc3752c1437efd138cd1c996b56b44c4",
+    "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed12/evaluation/dyadic_ogb_41f169f86c1c.npz": "8a5e8438789aaee30848a44ff6346ce3f1a94c81d408e82d94a6a7e49e30f62f",
+    "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed13/evaluation/dyadic_ogb_41f169f86c1c.npz": "3be7d60eb5c4a44517db8bc7288d184c8763e55c227c6375bdd9442c61787dbe",
+    "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed14/evaluation/dyadic_ogb_41f169f86c1c.npz": "df4aec3b106e1da19ff395287a48794cfe61fe2472d954f23e46436e6ef9da3d",
+    "experiments/out/revision/controls_v2/real_bank_marketing/evaluation/defensive_9e0bb4f6efe4.json": "c441bf518c652bc7313045bd0dbbfb1a5a4131fd488080c4d52887641e597e59",
+    "experiments/out/revision/controls_v2/real_bank_marketing/evaluation/logistic_794c4638c8c9.json": "ce17bd171db8ac90a108cb98f821c51d23d15a0e370440733ba0b7e7a56e6b27",
+    "experiments/out/revision/controls_v2/real_bank_marketing/evaluation/squared_ogd_f8d3fa07daf9.json": "c40a0a8bcc02a20f379fc2b68843bc769183d3c49a61499e866917ff38700e84",
+    "experiments/out/revision/controls_v2/real_moa_airlines/evaluation/defensive_9e0bb4f6efe4.json": "eacfc705e868f9411d1273ec3d4edf06e13bf4da3ea6f90839545c3771ea0b9d",
+    "experiments/out/revision/controls_v2/real_moa_airlines/evaluation/logistic_7fbfaea789b5.json": "1bec6fc657f12ac56cc5a1c5eaf82108b6e8f16278ee4e808b36f4cc7caab912",
+    "experiments/out/revision/controls_v2/real_moa_airlines/evaluation/squared_ogd_6fe1aefa6acb.json": "d8d9ef843ad24e565f76bbfc65fbe2126d299fd1a9b487fb76ce2f09a0b311a9",
+    "experiments/out/revision/controls_v2/real_moa_electricity/evaluation/defensive_9e0bb4f6efe4.json": "52d922dd21dab8b187bb48883044517dab6fb37ef9eba973f92c122a9702620c",
+    "experiments/out/revision/controls_v2/real_moa_electricity/evaluation/logistic_ffc3248ef19f.json": "eadf8274dee7670b72c8902b7134b11651f4f9f28eef9416aee932621af89cb8",
+    "experiments/out/revision/controls_v2/real_moa_electricity/evaluation/squared_ogd_62fb96b437ff.json": "08caa06cc2086b3ee14d23adf858f4c2c9f599045a56a0bb83a8cea8a4a05f15",
+    "experiments/out/revision/controls_v2/real_uci_occupancy/evaluation/defensive_9e0bb4f6efe4.json": "a3bbe09ceac3c49a00866b2a14fc82744406c5bc32da5bf9f4589208f345cd7a",
+    "experiments/out/revision/controls_v2/real_uci_occupancy/evaluation/logistic_ffc3248ef19f.json": "c0e57c8ccf87b605a8582b1382e2955448256ce3468b7b4fe8794a04012f11ea",
+    "experiments/out/revision/controls_v2/real_uci_occupancy/evaluation/squared_ogd_6fe1aefa6acb.json": "f4298084b952e38e407913a4f4b0105f43d4e375f4a0e3d4ee7a199ad18a3bf1",
+    "experiments/out/revision/report/summary.csv": "8ef60283b07645e17abc44be08d3ba7bed788f47b30f253bbe2d92f95f4643f7",
+    "experiments/out/revision/controls_v2/run_config.json": "4421eb338ae5394c32fef59df7761d8c32cda6487cf316c1e2d4e8950b2a4d3b",
+    "experiments/out/revision/half_validation_v1/run_config.json": "582d8e475c2f5e50aa84634cf47d3f493a5182b6d1e1f3bb9e6cb7eccd0b1efe",
+    "experiments/out/revision/linear_v1/run_config.json": "f73ba9fe7fb5cd85789b275103e8d022b0dd2d4a7ca90e33e76f791e9feb9a78",
+    "experiments/out/revision/shared_oracle_v1/run_config.json": "5010584c305a7c1b2687b1dfacb80a051cf0a93c137ba7df0db71a58777ff112",
+    "experiments/out/revision/stump_controls_v1/run_config.json": "806cb9eae788d31b631174017e746d64cb777cbe73f44a69dc2b954827576d0f",
+    "experiments/out/revision/stumps_v1/run_config.json": "a795c5a59b35bcc6dbdf355593fa2dc69eba73df23fb2271c53bee6d324579b8"
+  },
+  "table_sha256": {
+    "finite_full_table.tex": "22bcda2c45e08c636d72bfacf6d4e542c2a80f5f17d27724801affdf61c3682e",
+    "finite_table.tex": "beacd617e1221ad0e66cfddc8ca9a3b3a5efbbfcbe65f4e0643d7ca3a66462aa",
+    "mixed_classifier_table.tex": "ea59740dc91176d8cfbe146a0acedf9853049dbaf74c8ec9eb6192fd88c61300",
+    "mixed_table.tex": "1c751f0a016c68b85640ebaeed63be1858c866dd32aa52a744a0246ac8296433",
+    "real_blocks_table.tex": "d9bc1b0643fe8edac9e332db1af829acc9a5bc48a1c2758adc1ebe554e8f3ada",
+    "real_table.tex": "792a20f3fcf41814f99de9148bf4ff27c5f38c1c41c4d0fc408216654cdb24ec",
+    "regression_table.tex": "41425725196dfda2f0d350a7d710b6ecd762e1aa7f50a31da5c53193cb2091a6",
+    "threshold_table.tex": "7740bf0576f7edc13ba95a790fed98d9ea4812e610d53da9f9eb9b9f4f4c6095"
+  },
+  "compact_traces": [
+    {
+      "path": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed10/evaluation/dyadic_logistic_4b17e6da8f0f.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18631535029235086,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19188327930324744,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed11/evaluation/dyadic_logistic_4b17e6da8f0f.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1867486801105375,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19123265707334453,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed12/evaluation/dyadic_logistic_4b17e6da8f0f.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18625791263242472,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19267283036732222,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed13/evaluation/dyadic_logistic_4b17e6da8f0f.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18870514233470512,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19449615661303793,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_logistic/mixed_T30000_seed14/evaluation/dyadic_logistic_4b17e6da8f0f.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18641042198330277,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19279221758590023,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/adaptive_defensive_e8396ef6f518.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1670118535235699,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1834478931796557,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed10/evaluation/defensive_9e0bb4f6efe4.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17162954768458102,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18213512117404634,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed11/evaluation/adaptive_defensive_e8396ef6f518.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16896784000396894,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18376491653703597,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed11/evaluation/defensive_9e0bb4f6efe4.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17107364122888666,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1825989452941319,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed12/evaluation/adaptive_defensive_e8396ef6f518.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16820305679440348,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18367435025070908,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed12/evaluation/defensive_9e0bb4f6efe4.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17356261102533307,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18234625467611015,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed13/evaluation/adaptive_defensive_e8396ef6f518.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1693668591842089,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1850752913449462,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed13/evaluation/defensive_9e0bb4f6efe4.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17275861889094787,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18341432898601,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed14/evaluation/adaptive_defensive_e8396ef6f518.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1676768253422214,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18369390028155455,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/mixed_v1/mixed_T30000_seed14/evaluation/defensive_9e0bb4f6efe4.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17022744005294232,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18254298806131047,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/adaptive_defensive_4f6fc7da1282.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1670118535235699,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1834478931796557,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/adaptive_defensive_74ea8749bd00.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1683207939170494,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18342859075961318,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/dyadic_logistic_1f6407507c0c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18631535029235086,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19188327930324744,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed10/evaluation/dyadic_logistic_fd237b5ca4ec.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18829208651953439,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19221710695910588,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/adaptive_defensive_4f6fc7da1282.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16896784000396894,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18376491653703597,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/adaptive_defensive_74ea8749bd00.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16981746143679619,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18372148063258306,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/dyadic_logistic_1f6407507c0c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1867486801105375,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19123265707334453,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed11/evaluation/dyadic_logistic_fd237b5ca4ec.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18928368476688012,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1917842697740671,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/adaptive_defensive_4f6fc7da1282.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16820305679440348,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18367435025070908,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/adaptive_defensive_74ea8749bd00.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16922906638855745,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1836261748448418,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/dyadic_logistic_1f6407507c0c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18625791263242472,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19267283036732222,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed12/evaluation/dyadic_logistic_fd237b5ca4ec.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18735152498848462,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19269540554120157,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/adaptive_defensive_4f6fc7da1282.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1693668591842089,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1850752913449462,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/adaptive_defensive_74ea8749bd00.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17074206314361556,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18504493853769174,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/dyadic_logistic_1f6407507c0c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18870514233470512,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19449615661303793,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed13/evaluation/dyadic_logistic_fd237b5ca4ec.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.19061433704926298,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19425964996953415,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/adaptive_defensive_4f6fc7da1282.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1676768253422214,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18369390028155455,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/adaptive_defensive_74ea8749bd00.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1677635754655886,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18364135401800055,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/dyadic_logistic_1f6407507c0c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18641042198330277,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19279221758590023,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_controls/mixed_T30000_seed14/evaluation/dyadic_logistic_fd237b5ca4ec.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.18768296986291455,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.19309814858501673,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed10/evaluation/dyadic_ogb_41f169f86c1c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.16845766911315294,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18435126263130558,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed11/evaluation/dyadic_ogb_41f169f86c1c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1700930096391281,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.184022769836981,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed12/evaluation/dyadic_ogb_41f169f86c1c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1690541078282407,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18459245108878372,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed13/evaluation/dyadic_ogb_41f169f86c1c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.17084678676634066,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.1859605388869634,
+          "start": 1000
+        }
+      ]
+    },
+    {
+      "path": "experiments/out/mechanisms/turnover_ensembles/mixed_T30000_seed14/evaluation/dyadic_ogb_41f169f86c1c.npz",
+      "retained_arrays": [
+        "scores",
+        "y",
+        "truth"
+      ],
+      "scored_intervals": [
+        {
+          "end": 30000,
+          "mse": 0.1688785929262349,
+          "start": 12437
+        },
+        {
+          "end": 12437,
+          "mse": 0.18504463930701795,
+          "start": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "code_sha256": "a49816deca08ba40608bb5165f4a42f5920c11eaa8badb1e6ded2cc5a1642d60",
+  "compact_grid": false,
+  "counts": [
+    1,
+    5,
+    20,
+    100
+  ],
+  "datasets": [
+    "electricity",
+    "occupancy"
+  ],
+  "dim": 128,
+  "extended_controls": true,
+  "families": [
+    "defensive",
+    "unboosted",
+    "ridge",
+    "vaw",
+    "logistic",
+    "squared_ogd"
+  ],
+  "features": "stumps",
+  "initialization_fraction": 0.1,
+  "max_rows": null,
+  "oracle_rates": [
+    1.0
+  ],
+  "out": "experiments/out/revision/stump_controls_v1",
+  "stump_quantiles": 9,
+  "timing_repeats": 1,
+  "validation_end_fraction": 0.2
+}

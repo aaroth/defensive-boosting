@@ -1,0 +1,7 @@
+# Python 3.12. The arXiv preprint uses requirements-arxiv.txt instead.
+river==0.26.1
+numpy==2.5.4
+scipy==1.18.1
+pandas==2.3.3
+matplotlib==3.11.2
+requests==2.34.2

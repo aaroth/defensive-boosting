@@ -1,0 +1,4002 @@
+[
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0224375,
+      "mse": 0.04487657893632351,
+      "randomized_error": 0.131952045188187,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_v2/binary_aggregation_seed10/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "08de6629f79642ef6acc94d4798740e9c7799a8d1a525978a0f9d2d3593de239",
+    "validation": {
+      "classification_error": 0.0405,
+      "mse": 0.0490622498120849,
+      "randomized_error": 0.13543463402569272,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2080625,
+      "mse": 0.1983796503874529,
+      "randomized_error": 0.20785903656620242,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed10/ogb_959a2a565fac.npz",
+    "trace_sha256": "c8881e42ea2bf8c8b28fce95e0d5b07c738184caf23ebdb32ad6fb1091d84a27",
+    "validation": {
+      "classification_error": 0.2185,
+      "mse": 0.20381186263589512,
+      "randomized_error": 0.2179002959517967,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.15075,
+      "mse": 0.09898454573261933,
+      "randomized_error": 0.1815423471535808,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed10/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "322e791cfa6b0f1624ecf1d882d9d5b8f2d3a6a65ee48dfb0a855212244a7025",
+    "validation": {
+      "classification_error": 0.0785,
+      "mse": 0.053446076765856367,
+      "randomized_error": 0.1297691825477762,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.048375,
+      "mse": 0.04965610060143073,
+      "randomized_error": 0.1352837367320342,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_v2/binary_aggregation_seed11/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "864555bbad98f0904ff2faa859c5b284c3fd5590d7ff4a7280d48984a0dd3ac3",
+    "validation": {
+      "classification_error": 0.0685,
+      "mse": 0.05279587304431948,
+      "randomized_error": 0.13460019320378627,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2111875,
+      "mse": 0.19935129799412746,
+      "randomized_error": 0.21136004751907012,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed11/ogb_959a2a565fac.npz",
+    "trace_sha256": "f15277e8e61066677bb8aedd09a15e974cf1a79b2a0e8a3ab5db4dd97f5d0340",
+    "validation": {
+      "classification_error": 0.2155,
+      "mse": 0.19963241545736327,
+      "randomized_error": 0.21544850791274162,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.16325,
+      "mse": 0.09818625781525761,
+      "randomized_error": 0.18653150932043125,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed11/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "e2673ae83faad8a11b77b73a3e265cb4f79d342debc78fa3b8ffe4f0f5f5f925",
+    "validation": {
+      "classification_error": 0.123,
+      "mse": 0.0697240334314266,
+      "randomized_error": 0.13638870475335707,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0194375,
+      "mse": 0.044225858771069916,
+      "randomized_error": 0.13335738346028606,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_v2/binary_aggregation_seed12/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "090d5ff168a967e798ab097e30de6f44e9a6d771d97ff470e6181483c44990e7",
+    "validation": {
+      "classification_error": 0.0395,
+      "mse": 0.045845801772319075,
+      "randomized_error": 0.12950304036540125,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.21025,
+      "mse": 0.1955195055011324,
+      "randomized_error": 0.21089290983852446,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed12/ogb_959a2a565fac.npz",
+    "trace_sha256": "6f37ba72506042bc09cbc8cd2451a6a2aece98535dd99e2317b147e5fd07351c",
+    "validation": {
+      "classification_error": 0.2015,
+      "mse": 0.18992888580497458,
+      "randomized_error": 0.2030998690355108,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.1549375,
+      "mse": 0.09213547253209912,
+      "randomized_error": 0.18675472180819958,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed12/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "51725aea3dd6874ebff273830372447fb685f62127b36f31db8e8e4eed8c0b13",
+    "validation": {
+      "classification_error": 0.0645,
+      "mse": 0.05120798311677791,
+      "randomized_error": 0.11611901074463228,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.013375,
+      "mse": 0.04215989309215071,
+      "randomized_error": 0.13154048263142892,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed13/ogb_455b65094527.npz",
+    "trace_sha256": "618a5b5f3bff460e799b5fd6ef6138c671586014537b962172f2c4a1cea6e11d",
+    "validation": {
+      "classification_error": 0.0335,
+      "mse": 0.04737180958941133,
+      "randomized_error": 0.135267183914564,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.206875,
+      "mse": 0.1980098606748673,
+      "randomized_error": 0.20669321119803283,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed13/ogb_959a2a565fac.npz",
+    "trace_sha256": "73677c5628af88951ba4cbcf3cb1673faa73b5a28ea68c8ee7a0b6d4c99e9554",
+    "validation": {
+      "classification_error": 0.2085,
+      "mse": 0.19569879397211706,
+      "randomized_error": 0.20944896810731217,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.1296875,
+      "mse": 0.08014877727283812,
+      "randomized_error": 0.16780883687895035,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_v2/binary_aggregation_seed13/evaluation/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "b69e116e091d0721fa7e4d5423fbd3550873ac3f76357f229f886c45c7cebda9",
+    "validation": {
+      "classification_error": 0.0095,
+      "mse": 0.02328704498019636,
+      "randomized_error": 0.0739472458490842,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.02075,
+      "mse": 0.04385577632969356,
+      "randomized_error": 0.13125580993364624,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_v2/binary_aggregation_seed14/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "862c2e7579bb03b26a8dc9d18d8366cac2d52d8a8315b25f49e631ee66a33d16",
+    "validation": {
+      "classification_error": 0.0295,
+      "mse": 0.042697584551025757,
+      "randomized_error": 0.12558180193957716,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2064375,
+      "mse": 0.19498766572821016,
+      "randomized_error": 0.2057677369007405,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed14/ogb_959a2a565fac.npz",
+    "trace_sha256": "daaeeacea4d1cfa4881c5b131571ea6c2a3af89d6ddfd8cb66a6437ea3f4963f",
+    "validation": {
+      "classification_error": 0.1975,
+      "mse": 0.18640855704782416,
+      "randomized_error": 0.19993276600518545,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.189625,
+      "mse": 0.1103959640491889,
+      "randomized_error": 0.20018562232573398,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed14/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "570f2b55970f08e74592aee0b4206132396754b797883c239b3c9968b0a1e65d",
+    "validation": {
+      "classification_error": 0.0485,
+      "mse": 0.04837822348161202,
+      "randomized_error": 0.12813411099007,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.506125,
+      "mse": 0.25277808301716786,
+      "randomized_error": 0.5005016328521028,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_v2/coins_seed10/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "ae79f458c579113a0133b12026c4ecb458f028feda001d69932b0d196a4aeb40",
+    "validation": {
+      "classification_error": 0.4985,
+      "mse": 0.2534794634205432,
+      "randomized_error": 0.4986196260112802,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.50125,
+      "mse": 0.50125,
+      "randomized_error": 0.50125,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed10/ogb_959a2a565fac.npz",
+    "trace_sha256": "233ea0bd110401448430e9a9408fabcfe8728074af2f717219622f5a1a634b7f",
+    "validation": {
+      "classification_error": 0.492,
+      "mse": 0.4919999113230811,
+      "randomized_error": 0.4920000221100495,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.506625,
+      "mse": 0.29222229390217536,
+      "randomized_error": 0.5017529935471025,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed10/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "7ddad54c34315a32a4f99f0cb16f4dad7a82659f8dc04cec96f3b51c73cca9ab",
+    "validation": {
+      "classification_error": 0.499,
+      "mse": 0.25349547283606505,
+      "randomized_error": 0.49861055828717776,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.5019375,
+      "mse": 0.25265157671435573,
+      "randomized_error": 0.5002111141627598,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_v2/coins_seed11/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "ed5d88836b3217173992b3b27f471ce40d2853c42be48e18ade73603b6a00459",
+    "validation": {
+      "classification_error": 0.4855,
+      "mse": 0.25331345025071905,
+      "randomized_error": 0.49899616400406804,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4965625,
+      "mse": 0.4965581508650247,
+      "randomized_error": 0.49656259577180534,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed11/ogb_959a2a565fac.npz",
+    "trace_sha256": "a7a3a17ca92a3d53ca1223a6dcd914ded30eacfa83d7d13b6cf66ff896daf745",
+    "validation": {
+      "classification_error": 0.4815,
+      "mse": 0.48144076161481053,
+      "randomized_error": 0.48150163320506034,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.504125,
+      "mse": 0.2962875739659926,
+      "randomized_error": 0.5024354623569613,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed11/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "d0d6ebc5820d4857246f7413f07d964857a98f52bf0a2a6017524fa9f2521651",
+    "validation": {
+      "classification_error": 0.497,
+      "mse": 0.25382882928685163,
+      "randomized_error": 0.4995015963854254,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.499,
+      "mse": 0.25246288219735535,
+      "randomized_error": 0.4999216123132355,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_v2/coins_seed12/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "efe6696e2ad897d6362a71be76b5c19afd40fe521e4188d9b18829356cca5bb8",
+    "validation": {
+      "classification_error": 0.519,
+      "mse": 0.2551411888144541,
+      "randomized_error": 0.5018238449907244,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4983125,
+      "mse": 0.498312499999671,
+      "randomized_error": 0.4983124999999801,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed12/ogb_959a2a565fac.npz",
+    "trace_sha256": "226c8b7f0a0150c40a33cf5be3ee878ba222040529546bbe3874224f2cb0c294",
+    "validation": {
+      "classification_error": 0.489,
+      "mse": 0.48899999808216366,
+      "randomized_error": 0.4890000000824245,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4970625,
+      "mse": 0.2857156766447523,
+      "randomized_error": 0.49877225766080613,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed12/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "582643f32750be121b4325dcfdc24ac5ad514bddea0224a1df9480486fa9540d",
+    "validation": {
+      "classification_error": 0.5235,
+      "mse": 0.25522021319999055,
+      "randomized_error": 0.5018467485313944,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.500375,
+      "mse": 0.2524909214793433,
+      "randomized_error": 0.4999758366714682,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_v2/coins_seed13/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "ffaf0656c590bb78732859929c69e32078586d87f8756180375bca4c0cc31677",
+    "validation": {
+      "classification_error": 0.511,
+      "mse": 0.2556569350670835,
+      "randomized_error": 0.5014734104030741,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5016875,
+      "mse": 0.5016874999999997,
+      "randomized_error": 0.5016875,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed13/ogb_959a2a565fac.npz",
+    "trace_sha256": "f849395771d88d9a0edc9ac9481cc5345eaba1ade787db9f231a271daf5a8b88",
+    "validation": {
+      "classification_error": 0.5015,
+      "mse": 0.501498204962722,
+      "randomized_error": 0.5015001355800637,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4953125,
+      "mse": 0.2898066509454817,
+      "randomized_error": 0.4986224410096753,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed13/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "2a103b3113ada605ec61136af690fc0fbecdd412ff2bb368d4be1ced2bd7977e",
+    "validation": {
+      "classification_error": 0.511,
+      "mse": 0.2559188131880897,
+      "randomized_error": 0.5017166168883372,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.495375,
+      "mse": 0.2523041190572228,
+      "randomized_error": 0.4995748403163956,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_v2/coins_seed14/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "8d39b0328529e4e4d4019e8d4f574585e70d75ac1162a8880c0b4509c233fdd2",
+    "validation": {
+      "classification_error": 0.505,
+      "mse": 0.2550887023735461,
+      "randomized_error": 0.5011722593444892,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4996875,
+      "mse": 0.4996875,
+      "randomized_error": 0.4996875,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed14/ogb_959a2a565fac.npz",
+    "trace_sha256": "8627d962e12647c10d2029e524032a31387fa5bd58b9f0b583e059ec8b214d12",
+    "validation": {
+      "classification_error": 0.501,
+      "mse": 0.500999984989552,
+      "randomized_error": 0.5010000005675413,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5000625,
+      "mse": 0.3189804251910441,
+      "randomized_error": 0.5015035420960565,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed14/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "fc3876b391f90f985f8eaa3f61e168bec9d051e99066d223322554bcf884bf32",
+    "validation": {
+      "classification_error": 0.504,
+      "mse": 0.25519844823805105,
+      "randomized_error": 0.5012986672332485,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.01510974526097513,
+      "randomized_error": 0.07730154556424475,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed10/ogb_455b65094527.npz",
+    "trace_sha256": "55cb3fb58def58404893909c155a254d0f52f42104e3858efe871f6694960cc9",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.009463923496040132,
+      "randomized_error": 0.054361727499266536,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.247125,
+      "mse": 0.2471160069606878,
+      "randomized_error": 0.24712608855364207,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed10/ogb_959a2a565fac.npz",
+    "trace_sha256": "e1805f6663511c41d544b799c965d728db4ecd8c64a1925521a1c8778b4a4205",
+    "validation": {
+      "classification_error": 0.268,
+      "mse": 0.2610490597302831,
+      "randomized_error": 0.2694393849304077,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.0012231882617858229,
+      "randomized_error": 0.017507849199598274,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_v2/majority_seed10/evaluation/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "74755e9edab3b493e613dd04d73a4ac5820b62627cae5dc2d3ac68ee9153df6a",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.00035030341880622483,
+      "randomized_error": 0.004391125159548603,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.008705501735761867,
+      "randomized_error": 0.05764883650307754,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed11/ogb_455b65094527.npz",
+    "trace_sha256": "507e1fc058af9a12cf66bafa6833636eb1a5aafe192bdb1d9dcab4941668b67b",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.010076703193755069,
+      "randomized_error": 0.05777832276153484,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2508125,
+      "mse": 0.24833912287736531,
+      "randomized_error": 0.2509156482753693,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed11/ogb_959a2a565fac.npz",
+    "trace_sha256": "0d92f0e11cbac1372e9da04ff64f6f8dff2f2376e9b40e508503c2d713f18004",
+    "validation": {
+      "classification_error": 0.2555,
+      "mse": 0.2465529625296445,
+      "randomized_error": 0.2550465333073151,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.0037467195912696226,
+      "randomized_error": 0.016240617195349836,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_v2/majority_seed11/evaluation/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "58934cc88e207908037656d05f35b040c913f7a786026e5fb7004ff5d41a5ba0",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 4.961619855873313e-05,
+      "randomized_error": 0.0024623221807079532,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.010750472845676028,
+      "randomized_error": 0.06656859923246244,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed12/ogb_455b65094527.npz",
+    "trace_sha256": "0041aa93c606f2eea310f71b685c4e33a4fbe378a1604d63cfcfe554deb4897a",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.007133784735289179,
+      "randomized_error": 0.05741254771691987,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.24525,
+      "mse": 0.24524999998991062,
+      "randomized_error": 0.2452499999987691,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed12/ogb_959a2a565fac.npz",
+    "trace_sha256": "5e970734b5bdafb382bec714f6266a05de224e2f764228c847fa2bef72248199",
+    "validation": {
+      "classification_error": 0.253,
+      "mse": 0.2421467334258458,
+      "randomized_error": 0.25257198521521845,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.03275,
+      "mse": 0.023490292673053317,
+      "randomized_error": 0.058580382225140455,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_v2/majority_seed12/evaluation/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "c50c46d9b26b5957903f2e7266096b0ea56a8dc6510c36e37606d1f16aaeb32d",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.089554557814415e-06,
+      "randomized_error": 8.67432487166173e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.009311950864492971,
+      "randomized_error": 0.05961556689025958,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed13/ogb_455b65094527.npz",
+    "trace_sha256": "4e12360f01ae801e5dcc1e2efe222ee260d3b2ad9f2e2132404dee718b74d204",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.011031696910857751,
+      "randomized_error": 0.061626317811968444,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2529375,
+      "mse": 0.24635626580969353,
+      "randomized_error": 0.25264565178302745,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed13/ogb_959a2a565fac.npz",
+    "trace_sha256": "a86e56298fe529cca48f02322687d3ff12c375da650ab1c720166bdb0a28f314",
+    "validation": {
+      "classification_error": 0.2595,
+      "mse": 0.25946199887471477,
+      "randomized_error": 0.2594995945431159,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 2.5967642115719693e-05,
+      "randomized_error": 0.0023654383375698025,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_v2/majority_seed13/evaluation/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "bba5d87be54d94618a2e9b4a1b52ffc989ec4deeb197ccf74adde5f98c8df71c",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 8.164981468421352e-07,
+      "randomized_error": 4.911231497437873e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.007690192325728437,
+      "randomized_error": 0.056789476144827974,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_v2/majority_seed14/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "39e8d9605a4c815acc4264a5a38006bafb01c3bb61f17f75dc08b89cfddc2844",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.0071929277067059,
+      "randomized_error": 0.05191764644156369,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.24675,
+      "mse": 0.24240032867499867,
+      "randomized_error": 0.24693377459504773,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed14/ogb_959a2a565fac.npz",
+    "trace_sha256": "9aa37664011b7dec4d2174941116de29fe743a3de76561c8f21da0d4fb5efc8b",
+    "validation": {
+      "classification_error": 0.2555,
+      "mse": 0.25180865290250243,
+      "randomized_error": 0.2554763325945356,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.021779732990276086,
+      "randomized_error": 0.07542778467867524,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed14/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "7ff7a164cce24bbf681c77953eed09ed4a2cde7feb0f9a990ef3173961609c65",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.009393318153814239,
+      "randomized_error": 0.04302123104120484,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3545625,
+      "mse": 0.22319850753737477,
+      "randomized_error": 0.4422030983251864,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_v2/probabilities_seed10/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "b30aec7f55b8d88e38521e8c1af28563064afa72b788076f164c5c73de3b209f",
+    "validation": {
+      "classification_error": 0.363,
+      "mse": 0.22403232627272154,
+      "randomized_error": 0.44527238463485763,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.404125,
+      "mse": 0.404125,
+      "randomized_error": 0.404125,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed10/ogb_959a2a565fac.npz",
+    "trace_sha256": "e8be1fe030686bea3bf32b305a28ea8bbe1dd7e102b9ce38aaba31398d033459",
+    "validation": {
+      "classification_error": 0.4185,
+      "mse": 0.41849999999065596,
+      "randomized_error": 0.41850000000171583,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5971875,
+      "mse": 0.3199041446139421,
+      "randomized_error": 0.5262879083316765,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed10/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "fcdfab069d4de360ab2691ac64bdad200a9aa6d731eff1e111a1f3775ffb8730",
+    "validation": {
+      "classification_error": 0.4105,
+      "mse": 0.23669264164557735,
+      "randomized_error": 0.4491668343220512,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3604375,
+      "mse": 0.22341864529225391,
+      "randomized_error": 0.4426767047408983,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_v2/probabilities_seed11/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "020d742b4fbcbffcc77e25124daeed04e59e0841dad4707e7d21c696cf6efce6",
+    "validation": {
+      "classification_error": 0.3635,
+      "mse": 0.2243383199326961,
+      "randomized_error": 0.44434895337218244,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.599875,
+      "mse": 0.5998749999994554,
+      "randomized_error": 0.5998749999998946,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed11/ogb_959a2a565fac.npz",
+    "trace_sha256": "71fb584c782184dc05c5a08f819d806dd0e9fc357c6d0b2de98a42cfc55a80ea",
+    "validation": {
+      "classification_error": 0.6,
+      "mse": 0.5999999959786212,
+      "randomized_error": 0.5999999995673643,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.477875,
+      "mse": 0.28171515439327105,
+      "randomized_error": 0.45946335194296434,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed11/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "7a4dc47702451decad32959654b01d111e29a9dccc81af6366cbf4b80d27aa0f",
+    "validation": {
+      "classification_error": 0.398,
+      "mse": 0.2469909487046091,
+      "randomized_error": 0.4544075767394593,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.356875,
+      "mse": 0.2227603392826235,
+      "randomized_error": 0.44243284413460254,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_v2/probabilities_seed12/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "cc9df12f170479416570fd4c3914282e27634334259a5036266f378af97e9934",
+    "validation": {
+      "classification_error": 0.362,
+      "mse": 0.22459992057031958,
+      "randomized_error": 0.4448784852933902,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4033125,
+      "mse": 0.40331249999999896,
+      "randomized_error": 0.40331250000000024,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed12/ogb_959a2a565fac.npz",
+    "trace_sha256": "bc1a73160189e440157d04f06f255c565ccb65c0941976c8eb7916df4a9e0c0b",
+    "validation": {
+      "classification_error": 0.3955,
+      "mse": 0.3954999999662699,
+      "randomized_error": 0.39550000000709407,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4098125,
+      "mse": 0.2733925879257915,
+      "randomized_error": 0.42831186646925296,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed12/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "8ef82beb7307a650a968b1cb8e624e750e7488649903a387eab8d1dd238e9afb",
+    "validation": {
+      "classification_error": 0.3915,
+      "mse": 0.23481658312118497,
+      "randomized_error": 0.43948957468487104,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3568125,
+      "mse": 0.22331478798766252,
+      "randomized_error": 0.44110007768154963,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_v2/probabilities_seed13/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "7b12a2f23d7e77122eff1df348a959cbe13f7383ef981b89bb7ea9c1bc4f9c64",
+    "validation": {
+      "classification_error": 0.362,
+      "mse": 0.22202932718444282,
+      "randomized_error": 0.44163190630427757,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5188125,
+      "mse": 0.516342608956903,
+      "randomized_error": 0.519174088888071,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed13/ogb_959a2a565fac.npz",
+    "trace_sha256": "c88d4c5bab1ad9f13593f65293ae4f2e43d43702946276f21a5296a3828c76a7",
+    "validation": {
+      "classification_error": 0.616,
+      "mse": 0.6159403298778038,
+      "randomized_error": 0.6159843801349839,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.397375,
+      "mse": 0.2725968473997747,
+      "randomized_error": 0.4256948089011793,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed13/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "0778981394cc7fc137afee436c078b0766df23b30715fe955960797cab878f3d",
+    "validation": {
+      "classification_error": 0.4065,
+      "mse": 0.2349409601545241,
+      "randomized_error": 0.4498728660849175,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3594375,
+      "mse": 0.223714579644889,
+      "randomized_error": 0.44331111361636794,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.14978661367769955,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_v2/probabilities_seed14/evaluation/ogb_455b65094527.npz",
+    "trace_sha256": "2f9d844d0f9b7001c0748fe00a304b2a517f7e61d912ca1e46d9a5bff22380f0",
+    "validation": {
+      "classification_error": 0.375,
+      "mse": 0.22683648574828386,
+      "randomized_error": 0.44927238870503855,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5128125,
+      "mse": 0.5097779180656776,
+      "randomized_error": 0.5127226504429699,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed14/ogb_959a2a565fac.npz",
+    "trace_sha256": "b5f08c391f56931c11cf1b28667fd109028d0265bb1e9cf1e3704ffa3648443a",
+    "validation": {
+      "classification_error": 0.551,
+      "mse": 0.550277664435363,
+      "randomized_error": 0.5511731655026074,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4005,
+      "mse": 0.2674146013018628,
+      "randomized_error": 0.4470109973536745,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 20,
+      "eta": 0.5991464547107982,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed14/ogb_f8ebb5cd928c.npz",
+    "trace_sha256": "e54eb065b271e191c8186c1904d5f2487aa63927c7b9f0cb1db0f0e5ca3dfb19",
+    "validation": {
+      "classification_error": 0.3925,
+      "mse": 0.2325729598546504,
+      "randomized_error": 0.4498164799373815,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 1.3901788647813768e-07,
+      "randomized_error": 1.4486137384944212e-05,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed10/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "9acd40e66f3a84a45279e610a36edcb8c72739544d77858de06f1d69bfafd1b3",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 3.17180385896481e-08,
+      "randomized_error": 3.982338420428888e-06,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.210375,
+      "mse": 0.19401641000930114,
+      "randomized_error": 0.2101963310133928,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed10/ogb_27de1be4d382.npz",
+    "trace_sha256": "7eb3676324f76e4ddd120b39faaae81ce9c7504fb41b5a56a89675ffea44ce08",
+    "validation": {
+      "classification_error": 0.2175,
+      "mse": 0.20058047386072114,
+      "randomized_error": 0.2193774550825539,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.002625,
+      "mse": 0.018032520562858322,
+      "randomized_error": 0.07550913514833962,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed10/ogb_33a38e720d2e.npz",
+    "trace_sha256": "5aa59177f4c3e3c13ee850759ff1982e91cfc69a9470701d2db8e18909fd4c30",
+    "validation": {
+      "classification_error": 0.014,
+      "mse": 0.02603106040230537,
+      "randomized_error": 0.0851528451106831,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.199125,
+      "mse": 0.18430595244636072,
+      "randomized_error": 0.2012446792671361,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed10/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "32ea086ceae628522378951fc80b7c3e63da9701cd161a260f75c52764762dac",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 2.7237971905961375e-05,
+      "randomized_error": 0.0002481439251843892,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.124,
+      "mse": 0.0843940339355853,
+      "randomized_error": 0.18685352083821857,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed10/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "eca16ba38ba6c3aee61787439c913af3a4cc1679760204a3739ee7eb7d9c4cc3",
+    "validation": {
+      "classification_error": 0.0495,
+      "mse": 0.07675918196891493,
+      "randomized_error": 0.19135446538268377,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.00026933775435738805,
+      "randomized_error": 0.0037377470583479016,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed11/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "45e5b7600a5ed3ef7a66ff9f20528fc3214856b7fdd26ada55a32eb4c81f0042",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.0,
+      "randomized_error": 0.0,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.21275,
+      "mse": 0.19967963704537992,
+      "randomized_error": 0.21152547633057886,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed11/ogb_27de1be4d382.npz",
+    "trace_sha256": "892b79b0e55d3949730530f7017ab427f6593ce84cd65a7df79dbaec37b2b904",
+    "validation": {
+      "classification_error": 0.2155,
+      "mse": 0.19854045824905792,
+      "randomized_error": 0.21701394168715776,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.002625,
+      "mse": 0.018130313002891536,
+      "randomized_error": 0.07602978294066168,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed11/ogb_33a38e720d2e.npz",
+    "trace_sha256": "28aa4098a68808a4d35a0807d2d4aeb902333b306039aa40ebfde862d459b1a6",
+    "validation": {
+      "classification_error": 0.0135,
+      "mse": 0.026440059913647774,
+      "randomized_error": 0.08793851412432786,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.198375,
+      "mse": 0.18334062551725466,
+      "randomized_error": 0.19972751344136683,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed11/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "4aac0697369182a3557a79bb24dd3183ad76fbfdb2ee463388af3f297b9279fe",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 2.92916464891968e-06,
+      "randomized_error": 9.877170837518192e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.10225,
+      "mse": 0.0804940212140592,
+      "randomized_error": 0.1874619186516915,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed11/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "db9e70573c0dc0a2aaa7cfd595ebba44d86a8e7a8c1a4ded087db252ed4675bb",
+    "validation": {
+      "classification_error": 0.123,
+      "mse": 0.08404801933222607,
+      "randomized_error": 0.18892083258630354,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.00011386701529240515,
+      "randomized_error": 0.0015883072080286513,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed12/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "1faf9f2f44b76f2c869806a367cbe768cc8cd7dcb6a8e9c7fd6bfd568f058a69",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.9517309993672106e-06,
+      "randomized_error": 3.1238846004351787e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2116875,
+      "mse": 0.202268304833972,
+      "randomized_error": 0.2119183891570839,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed12/ogb_27de1be4d382.npz",
+    "trace_sha256": "ab74a254299923841c3d5b664113d10e0dafa157305428ecc7719090f3f77668",
+    "validation": {
+      "classification_error": 0.2015,
+      "mse": 0.18927735486237868,
+      "randomized_error": 0.20133234153174165,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0028125,
+      "mse": 0.017673368919208274,
+      "randomized_error": 0.07457375668125978,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed12/ogb_33a38e720d2e.npz",
+    "trace_sha256": "5d6d8170db3fb06c03539db87405e239c741686b6b9459765a9abedc0fd4074e",
+    "validation": {
+      "classification_error": 0.0115,
+      "mse": 0.023789817106473526,
+      "randomized_error": 0.08247744364691971,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2036875,
+      "mse": 0.19000649633692077,
+      "randomized_error": 0.20617615701426006,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed12/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "4c4a5b4ed08bbf580dedf5ece1d1c5cd4acc6f0b080f80f1b4abbd9d062ff38e",
+    "validation": {
+      "classification_error": 0.0005,
+      "mse": 0.00037203635983275573,
+      "randomized_error": 0.0017593630850466012,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.1085,
+      "mse": 0.08302827116641799,
+      "randomized_error": 0.1865678310150011,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed12/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "a0ae9773c7c51b915b865c4b6e0db1eccbabd66f4f6da7d7ffa51d1140974fbf",
+    "validation": {
+      "classification_error": 0.103,
+      "mse": 0.0813348009715572,
+      "randomized_error": 0.18743625783252885,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 4.410781937052066e-05,
+      "randomized_error": 0.0010273150408556767,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed13/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "83c7abf3486f10eb6e2f3423162a89cc276610519f6f2a1ae376c7ad64dc5388",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.0,
+      "randomized_error": 0.0,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.21,
+      "mse": 0.2003858982360845,
+      "randomized_error": 0.21018121758700403,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed13/ogb_27de1be4d382.npz",
+    "trace_sha256": "eee584f902a1b04a9db3ddf442f91ee08dfc5a71bf4d8f73e09655b0080c33a0",
+    "validation": {
+      "classification_error": 0.2285,
+      "mse": 0.2114257943748911,
+      "randomized_error": 0.22629735402035425,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.002125,
+      "mse": 0.017867966079108816,
+      "randomized_error": 0.07604488561681003,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed13/ogb_33a38e720d2e.npz",
+    "trace_sha256": "26aabe01aee5f32c48eb8a27436280955842873f625f8f0c2176299cdd05d97e",
+    "validation": {
+      "classification_error": 0.02,
+      "mse": 0.02520559464660232,
+      "randomized_error": 0.08201854589435059,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2066875,
+      "mse": 0.1903626746266322,
+      "randomized_error": 0.20737273037425819,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed13/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "fb40cf6be25007ea21b317c9ec3274527369ece245f67ea65e672a8ef5a85706",
+    "validation": {
+      "classification_error": 0.0035,
+      "mse": 0.00475413276571095,
+      "randomized_error": 0.015443357533624514,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.1105625,
+      "mse": 0.08344905732426414,
+      "randomized_error": 0.18727839317301664,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed13/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "d4242c356d2e5757ee66f41f60fced6e75130fef4363eff8aa1f372be978b6f1",
+    "validation": {
+      "classification_error": 0.087,
+      "mse": 0.07659503668761232,
+      "randomized_error": 0.187239971086534,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.0,
+      "randomized_error": 0.0,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed14/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "19da4a1ed47b9a788c9e6202d718f90508f1f47216617a7b609abc96b0bdf53c",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.0,
+      "randomized_error": 0.0,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2124375,
+      "mse": 0.19623005976658123,
+      "randomized_error": 0.21236812649815795,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed14/ogb_27de1be4d382.npz",
+    "trace_sha256": "afef216fa7ad477c17aa9c48e3b224aa875c56900df7509ed3fc923059575321",
+    "validation": {
+      "classification_error": 0.1975,
+      "mse": 0.1774790623623438,
+      "randomized_error": 0.19708450614158238,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0026875,
+      "mse": 0.016736040227880403,
+      "randomized_error": 0.07281409053403885,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed14/ogb_33a38e720d2e.npz",
+    "trace_sha256": "4d9efdb27f09b682a8773c77c6e04bdabcaaaa2472d1bf07853c9d05687882c7",
+    "validation": {
+      "classification_error": 0.0105,
+      "mse": 0.022856483447439017,
+      "randomized_error": 0.07996381759766462,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2055625,
+      "mse": 0.18708701557098573,
+      "randomized_error": 0.20646619774245822,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/ogb_rates/binary_aggregation_seed14/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "4ac545dca1db762bdc248f27e11112b9a1441dfb9b61a95dbcceb2c67a316c23",
+    "validation": {
+      "classification_error": 0.015,
+      "mse": 0.012114002139334654,
+      "randomized_error": 0.027884211798525318,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0805625,
+      "mse": 0.07646465928263058,
+      "randomized_error": 0.1848492060884244,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "binary_aggregation",
+    "trace": "experiments/out/mechanisms/finite_counts/binary_aggregation_seed14/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "56708f71a81931436f6fd3ae99ecb175f7fc42cf0d4448e78f20bdeaa373a006",
+    "validation": {
+      "classification_error": 0.1125,
+      "mse": 0.07775842355843374,
+      "randomized_error": 0.18196158962837042,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5060625,
+      "mse": 0.2528010725988215,
+      "randomized_error": 0.5005515768685622,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed10/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "e5c222e85507d769ee4804d3c0912daa027e8bec5842245fa69bad94030a4f11",
+    "validation": {
+      "classification_error": 0.5,
+      "mse": 0.25349186097251214,
+      "randomized_error": 0.49862362492289974,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.50175,
+      "mse": 0.5017459459182991,
+      "randomized_error": 0.5017500057263871,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed10/ogb_27de1be4d382.npz",
+    "trace_sha256": "f4226abbe62ea80a685f1500327bf9b26fb826de1db1c0d86879e635a300adbf",
+    "validation": {
+      "classification_error": 0.505,
+      "mse": 0.5049999786623769,
+      "randomized_error": 0.5049999996177834,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.505625,
+      "mse": 0.2527988227916553,
+      "randomized_error": 0.5005497062750753,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed10/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "574d96361e1e94ed01e31666a5c4ed32900fddd3c1ec0adf29e5854b74ecad67",
+    "validation": {
+      "classification_error": 0.4985,
+      "mse": 0.2534806664053563,
+      "randomized_error": 0.4986100545184579,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5005,
+      "mse": 0.4927044803916241,
+      "randomized_error": 0.5009624708810014,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed10/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "934a177bd36408ebb86748f9a608a9310137487c9163d2defbf4916abd874b89",
+    "validation": {
+      "classification_error": 0.497,
+      "mse": 0.26479377311909685,
+      "randomized_error": 0.4994382683224964,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.500625,
+      "mse": 0.25933773231910584,
+      "randomized_error": 0.5003277885308065,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed10/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "527c4e93da23e7d1677f8b98097f4c50b1e38bbba927ef03e0880be68baa55b8",
+    "validation": {
+      "classification_error": 0.51,
+      "mse": 0.2537636886512253,
+      "randomized_error": 0.4993151179091968,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5015625,
+      "mse": 0.2526366453897229,
+      "randomized_error": 0.5001608930762067,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed11/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "4717972a6887bd1d94cc4039663d2982cb8dc3724a690d83e69fcd597fb38cd6",
+    "validation": {
+      "classification_error": 0.4885,
+      "mse": 0.25335088445589254,
+      "randomized_error": 0.49892962915978184,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5014375,
+      "mse": 0.5014335856401585,
+      "randomized_error": 0.5014381376320434,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed11/ogb_27de1be4d382.npz",
+    "trace_sha256": "6c64a566e9f80c5fca4efa8ada95ee7386cf8c60d92b43582b81abaf8299012e",
+    "validation": {
+      "classification_error": 0.494,
+      "mse": 0.4863249920509561,
+      "randomized_error": 0.4934496352346697,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.501875,
+      "mse": 0.25263778960638633,
+      "randomized_error": 0.500163496990368,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed11/ogb_33a38e720d2e.npz",
+    "trace_sha256": "5a972cba2619ed31f369f3482549906b757f8226104ecd426e3c7d15f5633103",
+    "validation": {
+      "classification_error": 0.489,
+      "mse": 0.2533554588765757,
+      "randomized_error": 0.49894843216184553,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5064375,
+      "mse": 0.5064374892646706,
+      "randomized_error": 0.506437499060871,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed11/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "d7d8ebe55807bb8e6f8b80668aa5f493daddebb2f62938fbc1c98fd8d3dd26fd",
+    "validation": {
+      "classification_error": 0.504,
+      "mse": 0.3779733064485614,
+      "randomized_error": 0.5078473062408141,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.4989375,
+      "mse": 0.256501060618317,
+      "randomized_error": 0.49973858707599034,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed11/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "108f4c2d530f636ae1c41feb23962f4ab1049aafebb14b665124a706d286ebe3",
+    "validation": {
+      "classification_error": 0.4845,
+      "mse": 0.25311046540053905,
+      "randomized_error": 0.49860653106770986,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.498125,
+      "mse": 0.2524523262123233,
+      "randomized_error": 0.4998797201180119,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed12/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "f72ae359d3286e588c6d4702a774d75ef3967a9d7c81c8cd89eeefd3a5f75cb8",
+    "validation": {
+      "classification_error": 0.522,
+      "mse": 0.2552252688901635,
+      "randomized_error": 0.5018640985498388,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.497125,
+      "mse": 0.4971189682794233,
+      "randomized_error": 0.49712455726221877,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed12/ogb_27de1be4d382.npz",
+    "trace_sha256": "6dff0638313bad5145081b7ed6f4f1f2566bef3f08d52c987135be104635074b",
+    "validation": {
+      "classification_error": 0.495,
+      "mse": 0.49499999893953145,
+      "randomized_error": 0.49500000006158745,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.498125,
+      "mse": 0.25245157198726687,
+      "randomized_error": 0.49987522934645284,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed12/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "dce711ce3c0b0a85436a5d1e4d95bc92a280886adc4fb008744d6c5e82fef7a1",
+    "validation": {
+      "classification_error": 0.5225,
+      "mse": 0.2552148882195107,
+      "randomized_error": 0.501865013855417,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5024375,
+      "mse": 0.4508140620699712,
+      "randomized_error": 0.5023826329210602,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed12/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "576c48e61b6d880cc0eabcafd04f4de1c5724ada696bfd5a940d9195c11086e4",
+    "validation": {
+      "classification_error": 0.522,
+      "mse": 0.25522453895988717,
+      "randomized_error": 0.5018634052008957,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.5000625,
+      "mse": 0.2563825673978231,
+      "randomized_error": 0.5001064018017366,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed12/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "dd824aed67044fae22d426b53b1623054a1fca54c15ef32643a9087330223157",
+    "validation": {
+      "classification_error": 0.52,
+      "mse": 0.25700616105740737,
+      "randomized_error": 0.5029392758130998,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4985,
+      "mse": 0.2524535866230077,
+      "randomized_error": 0.49994171512698543,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed13/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "bb66d631bb4503e51bdf6e615033744157fa0f410cdb3f54d02ba14edce6de2b",
+    "validation": {
+      "classification_error": 0.5095,
+      "mse": 0.25570759456418035,
+      "randomized_error": 0.5015399329378729,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4995,
+      "mse": 0.499499981046092,
+      "randomized_error": 0.49950000022323043,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed13/ogb_27de1be4d382.npz",
+    "trace_sha256": "242b18db5932afa20de63493411d50c99123ff71e283fbc913075e04d983f061",
+    "validation": {
+      "classification_error": 0.485,
+      "mse": 0.47918534301094573,
+      "randomized_error": 0.4857241356678327,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.4983125,
+      "mse": 0.25245415375281915,
+      "randomized_error": 0.4999420394017028,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed13/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "ed8a622c21a16092caea203eae16580cd42d3a62c238929ef3b6a778d2903357",
+    "validation": {
+      "classification_error": 0.5095,
+      "mse": 0.25568804701422243,
+      "randomized_error": 0.5015263370531339,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4983125,
+      "mse": 0.48977718010497834,
+      "randomized_error": 0.4978931045417672,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed13/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "2c39cbbd14b61604cc38ca374b835d1d51a15d79a695ecbe410e265c9c553ca7",
+    "validation": {
+      "classification_error": 0.506,
+      "mse": 0.2562071810848804,
+      "randomized_error": 0.5010907681071891,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.496125,
+      "mse": 0.26036868742225905,
+      "randomized_error": 0.4995056473106166,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed13/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "a461fcad36d9efcbabc2373553e7a054bfca107ee74e00e1a96bea61888f057b",
+    "validation": {
+      "classification_error": 0.5,
+      "mse": 0.25611525697147924,
+      "randomized_error": 0.5002363995474016,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.496,
+      "mse": 0.2522492241370452,
+      "randomized_error": 0.4994978009700812,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed14/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "4e00bf910a081399b78b928744dc757debae00afd3b61ed808e6c90429d31f94",
+    "validation": {
+      "classification_error": 0.503,
+      "mse": 0.2551373023578941,
+      "randomized_error": 0.5012101621056045,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5038125,
+      "mse": 0.49388705216943074,
+      "randomized_error": 0.5039778275901708,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed14/ogb_27de1be4d382.npz",
+    "trace_sha256": "2343fb3f60fbbd47c63219687f1c47eb75c97dc8bba35b96f8b347420d3a1528",
+    "validation": {
+      "classification_error": 0.4985,
+      "mse": 0.48558319968772656,
+      "randomized_error": 0.49962817041087143,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.4964375,
+      "mse": 0.25225466855782275,
+      "randomized_error": 0.49950084103331244,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed14/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "81465e45ff99665e5a3391da79e75b9d82235a697cc20e1f31c1eaeb26c1fcc1",
+    "validation": {
+      "classification_error": 0.504,
+      "mse": 0.25513086542922514,
+      "randomized_error": 0.501209274146001,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.49975,
+      "mse": 0.4973454294396084,
+      "randomized_error": 0.4999052889624934,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/ogb_rates/coins_seed14/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "4027704fae37f2cc9019f02397e8051a171270e95c31f74e3713b6995d98e4b9",
+    "validation": {
+      "classification_error": 0.513,
+      "mse": 0.2574128261862738,
+      "randomized_error": 0.501717642285386,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.492625,
+      "mse": 0.2634658456761847,
+      "randomized_error": 0.49822293784991095,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "coins",
+    "trace": "experiments/out/mechanisms/finite_counts/coins_seed14/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "97f25aaf4c587b20364569640f8a5c430c45f95ca07dc398de430c86eeb5bac5",
+    "validation": {
+      "classification_error": 0.5,
+      "mse": 0.25581964071432467,
+      "randomized_error": 0.5009790655190858,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 7.242333795316762e-07,
+      "randomized_error": 2.375707846356362e-05,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed10/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "b71e27b5545ac545de42e91d9d00613edb69d719a85eb3f5b9b738d9e179585f",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 9.49835486776599e-06,
+      "randomized_error": 0.00012449275147060555,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2536875,
+      "mse": 0.25323763321380294,
+      "randomized_error": 0.25363983196240497,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed10/ogb_27de1be4d382.npz",
+    "trace_sha256": "42437ccc617a00f362839357745c1aa97de0e89d43f5eb3fed6a1049f9a2ee3a",
+    "validation": {
+      "classification_error": 0.237,
+      "mse": 0.17052708656101892,
+      "randomized_error": 0.23680260563930802,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 4.6151041798816587e-08,
+      "randomized_error": 2.85082706664843e-06,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed10/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "6ddb1fb88486117b1f6196e9efe7cd649072c175e6f9413a342634be3535d59d",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 2.1998394707571762e-06,
+      "randomized_error": 6.807374415606237e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0380625,
+      "mse": 0.03209492417905086,
+      "randomized_error": 0.03946987843519398,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed10/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "34054e1928805ce48b38f87668d09a1b059e6eb9dc82a8acb7971c51879af1a9",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 2.9126508344425014e-05,
+      "randomized_error": 0.00021531155519549135,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.047125,
+      "mse": 0.06782592593153959,
+      "randomized_error": 0.18093275472254994,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed10/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "2536915fec284e1dc80e37501f7f3be6bc7e4a180eb44101af7dc626d1809c54",
+    "validation": {
+      "classification_error": 0.079,
+      "mse": 0.07004115209923896,
+      "randomized_error": 0.17828190653358547,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 3.5864374319750094e-07,
+      "randomized_error": 6.562133976955636e-06,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed11/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "54e5fc35a9d2657d9ff27d5c28cb9b281b49c84b6c245b920dbdbf7f77d86315",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 2.0051945773398487e-06,
+      "randomized_error": 4.186775114628602e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.247625,
+      "mse": 0.2411172127227191,
+      "randomized_error": 0.24849012686344898,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed11/ogb_27de1be4d382.npz",
+    "trace_sha256": "353d964b52374fb9638f49158023fe6856bc4c66bff8bb009e18c113a6f3f2ad",
+    "validation": {
+      "classification_error": 0.2555,
+      "mse": 0.255442714120554,
+      "randomized_error": 0.25549868367911105,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 3.909724331735433e-08,
+      "randomized_error": 1.5631947119072037e-06,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed11/ogb_33a38e720d2e.npz",
+    "trace_sha256": "78d67547988d973d17508b9dbb5010a8ec7f86d0f081afda5733aace6a920c3d",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.1467887333112258e-05,
+      "randomized_error": 0.00024940383280805113,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.1276875,
+      "mse": 0.12012716239761409,
+      "randomized_error": 0.12746906875878353,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed11/evaluation/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "d28559f8344a023b4a160049684dd502ea313e7fcdc69d1a7749b563bc8804fb",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 6.247837667094947e-07,
+      "randomized_error": 1.7674611264600626e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 0.05115027815055272,
+      "randomized_error": 0.17329415166489678,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed11/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "9af3527a34c1bc149b7988c851891ee6bc701500240ffa8ff3259027be8656a3",
+    "validation": {
+      "classification_error": 0.0125,
+      "mse": 0.06162309267253782,
+      "randomized_error": 0.17022628255616384,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 6.451280281802882e-07,
+      "randomized_error": 2.2345821778144357e-05,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed12/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "4f13f170767ffba1c6ef898bf2b6501cd6c35ff0ddcc0cc8ee7e3e70257cf322",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.6447317654902227e-06,
+      "randomized_error": 4.349790436678841e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2471875,
+      "mse": 0.24395146562999548,
+      "randomized_error": 0.24741255204804014,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed12/ogb_27de1be4d382.npz",
+    "trace_sha256": "d15852b167bb258b2c4252884a66a463da66ff579a8eb491c133f46be101432c",
+    "validation": {
+      "classification_error": 0.263,
+      "mse": 0.26272253509626625,
+      "randomized_error": 0.2629916780769648,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 1.5500229348702389e-07,
+      "randomized_error": 8.411473698940704e-06,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed12/ogb_33a38e720d2e.npz",
+    "trace_sha256": "13676ab3f425dc2fc081b1b98e90e174dd27571dbc9e51a0672b168199bb463b",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.6579919342552798e-05,
+      "randomized_error": 0.00018794882913374293,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.10175,
+      "mse": 0.09544480518194419,
+      "randomized_error": 0.10280251015163396,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed12/evaluation/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "2dd4384dd4466297c5ca97494afa99a7a08a8aee8c5e202f96eea676b1462544",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.3307882741926473e-06,
+      "randomized_error": 2.6687349526397534e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.079125,
+      "mse": 0.07891754581901521,
+      "randomized_error": 0.1973860339982756,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed12/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "6cddc5524fa4a8073d00bb637a59b7f82a3c3a39bcb448c6508f1fc7c2f77ab5",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 0.049219566602310055,
+      "randomized_error": 0.18161734524099898,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 2.156687258640543e-06,
+      "randomized_error": 2.4988224878182826e-05,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed13/evaluation/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "ad703d4484d028726ebb7323371fb09cccdcdc3d9d5ce4b3ba35df906c293405",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 3.719903022927648e-07,
+      "randomized_error": 1.3786813536500547e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2485625,
+      "mse": 0.24856248096418784,
+      "randomized_error": 0.24856250341815422,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed13/ogb_27de1be4d382.npz",
+    "trace_sha256": "ac7d315aaced992b891c1477aebaca867ee10a14592d0336a2337533e20929cb",
+    "validation": {
+      "classification_error": 0.2595,
+      "mse": 0.25949662139697516,
+      "randomized_error": 0.25949933658798807,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 3.9881237325749536e-07,
+      "randomized_error": 8.51604600043819e-06,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed13/ogb_33a38e720d2e.npz",
+    "trace_sha256": "d6c9b16008b193280545e5622071e13bf2fd8a1b5b84029c488a96418ebc9ead",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 8.807152029687507e-06,
+      "randomized_error": 0.00019678206769970384,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.126125,
+      "mse": 0.12293061278561775,
+      "randomized_error": 0.12780229161057446,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed13/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "fb5689bdbaabd2acfec241609a14d4b21620e02b5279605ca1ab103b927a3ff0",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.1389056009426737e-05,
+      "randomized_error": 7.546209647706171e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0455625,
+      "mse": 0.06302328198700322,
+      "randomized_error": 0.17533626792942522,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed13/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "2a39f5640f90d2db976d0f2bec21658d7dfe100cada07800d931c848324779cd",
+    "validation": {
+      "classification_error": 0.014,
+      "mse": 0.048600676636517945,
+      "randomized_error": 0.1789986931045791,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 1.8660067595735473e-06,
+      "randomized_error": 2.7752205042847418e-05,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed14/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "cb4eefe1e5748bd6e611b2707615c770ded99a1766145c1ae7115b53ea9d90e8",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.5680233296719856e-05,
+      "randomized_error": 0.00014950884956087105,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.2564375,
+      "mse": 0.2503410765633742,
+      "randomized_error": 0.25344991804835926,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed14/ogb_27de1be4d382.npz",
+    "trace_sha256": "6962c777d6afaaba9faed4e982ceec70957531a9d44dd8ca62dde83e96de7f3f",
+    "validation": {
+      "classification_error": 0.2555,
+      "mse": 0.08848650369310761,
+      "randomized_error": 0.1514942151380458,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.0,
+      "mse": 9.252009631462622e-07,
+      "randomized_error": 1.619500496225853e-05,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/ogb_rates/majority_seed14/ogb_33a38e720d2e.npz",
+    "trace_sha256": "1196c4a8e5d2c8f9dd14267ed083b19a9adf20efa9fb4f91f198f1d0e81b7a93",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.3962140647150617e-06,
+      "randomized_error": 4.228744332111792e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.0864375,
+      "mse": 0.07821517179008308,
+      "randomized_error": 0.0855597752507117,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed14/evaluation/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "7a7f559e33052fd8d39752549e34f2670b4f5d1169cd92c3575116e0eedc109a",
+    "validation": {
+      "classification_error": 0.0,
+      "mse": 1.1254495727968413e-06,
+      "randomized_error": 3.039423694276458e-05,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.044,
+      "mse": 0.06110497666544765,
+      "randomized_error": 0.17547026963790818,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "majority",
+    "trace": "experiments/out/mechanisms/finite_counts/majority_seed14/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "661c2e11b793c24fec271f076ba435c42d5f513d1171dbf46de546f735afbcb8",
+    "validation": {
+      "classification_error": 0.0145,
+      "mse": 0.06523542123365116,
+      "randomized_error": 0.18073544735691122,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.3566875,
+      "mse": 0.22320370175608711,
+      "randomized_error": 0.4440648328687814,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed10/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "93e21d0e11a7d71dd9004f6e049c655e89bce90dd3368299da6b1e832c747f13",
+    "validation": {
+      "classification_error": 0.3615,
+      "mse": 0.22408209681725413,
+      "randomized_error": 0.44548466935846026,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4063125,
+      "mse": 0.40389042015782106,
+      "randomized_error": 0.4064376320878186,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed10/ogb_27de1be4d382.npz",
+    "trace_sha256": "230fa781eec6278252ebc6bf0f4d85c470df69366c20085a6aeac576b6616bdf",
+    "validation": {
+      "classification_error": 0.4185,
+      "mse": 0.41849992204333314,
+      "randomized_error": 0.4185000856796779,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.356375,
+      "mse": 0.22320559504820672,
+      "randomized_error": 0.4440664773513356,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed10/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "6cc5703a4377c2478523b9525210c1ad344d82c15fa19b3a72db0e22521d3d94",
+    "validation": {
+      "classification_error": 0.363,
+      "mse": 0.22407904107154292,
+      "randomized_error": 0.44550062983673455,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.5574375,
+      "mse": 0.5546915076906654,
+      "randomized_error": 0.5573854005842511,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed10/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "ba87d065edb19555c95504af85aa83fd56c5a2120c68a8a83c4e9582f10f3b02",
+    "validation": {
+      "classification_error": 0.4185,
+      "mse": 0.41848356157122246,
+      "randomized_error": 0.41850190058906916,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.379125,
+      "mse": 0.23681759995297114,
+      "randomized_error": 0.45047739771952944,
+      "rounds": 16000
+    },
+    "seed": 10,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed10/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "40f99bd50c8050982c6a1bb9cd522fe61847bf25e7dfda35c07ad69b54444e3e",
+    "validation": {
+      "classification_error": 0.384,
+      "mse": 0.228815992464293,
+      "randomized_error": 0.4382232921679471,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.356375,
+      "mse": 0.2226046575732119,
+      "randomized_error": 0.44327711463785124,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed11/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "6e338a8b1d4c245b570d5128a6f1e6783220dd50cbb13f1b55e82da6c56c2eaf",
+    "validation": {
+      "classification_error": 0.3625,
+      "mse": 0.22451399294896773,
+      "randomized_error": 0.4446480997012668,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.400125,
+      "mse": 0.4001249999826891,
+      "randomized_error": 0.40012500000430906,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed11/ogb_27de1be4d382.npz",
+    "trace_sha256": "79319788a464f8b41975b4d3b60a49d53da473b607b8d3ac17b780ddef11f2d1",
+    "validation": {
+      "classification_error": 0.398,
+      "mse": 0.3915885883363047,
+      "randomized_error": 0.3987211675944467,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3563125,
+      "mse": 0.22260232601877478,
+      "randomized_error": 0.4432732111590786,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed11/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "6e5b218e934467ac55f95f2d56fc2e8731e55def0394693eca6d993dff617fa6",
+    "validation": {
+      "classification_error": 0.3615,
+      "mse": 0.22449570240195318,
+      "randomized_error": 0.4446224595507512,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.400125,
+      "mse": 0.4001222634644409,
+      "randomized_error": 0.4001261252445206,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed11/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "4c9439f14afdb0bbf7774c41da24584334e20b71b023041bf13840a46bdc6c84",
+    "validation": {
+      "classification_error": 0.4,
+      "mse": 0.3999996712891966,
+      "randomized_error": 0.40000008732288134,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3988125,
+      "mse": 0.2311784611304341,
+      "randomized_error": 0.45648020591840904,
+      "rounds": 16000
+    },
+    "seed": 11,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed11/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "0a205a51aa4301c800e0d302f0f0b4f3bf216828e805ac780c77c6282972a18d",
+    "validation": {
+      "classification_error": 0.396,
+      "mse": 0.23613260181776394,
+      "randomized_error": 0.44197334038341723,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.356,
+      "mse": 0.22286968954646602,
+      "randomized_error": 0.44378661950690096,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed12/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "207e8c07d8dc12ee7933de766a9842669fb7b624bd7a5f7b10fc5a0f2e58f3af",
+    "validation": {
+      "classification_error": 0.36,
+      "mse": 0.2246858690478877,
+      "randomized_error": 0.4450838883389848,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.39775,
+      "mse": 0.3977499999823704,
+      "randomized_error": 0.39775000000512,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed12/ogb_27de1be4d382.npz",
+    "trace_sha256": "53c91aa7edd5a4d5ac7da61f84309d773be1d904051e1e54bf2f6d2ae053fa3a",
+    "validation": {
+      "classification_error": 0.3995,
+      "mse": 0.39949999991232443,
+      "randomized_error": 0.39950000002008657,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3563125,
+      "mse": 0.22287207790562036,
+      "randomized_error": 0.4437907227817062,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed12/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "dbd1282e7697e50d55fb8b5f1f71db8595b090963d9a9ec10dfac9fa3471f08a",
+    "validation": {
+      "classification_error": 0.3615,
+      "mse": 0.2246483615405656,
+      "randomized_error": 0.44506316055848266,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.396875,
+      "mse": 0.39133029867403285,
+      "randomized_error": 0.39992181066345245,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed12/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "8c50998aeb23066f091d6ae82a2defc464b0bc2237d8da14746839b8e8f8d087",
+    "validation": {
+      "classification_error": 0.3605,
+      "mse": 0.22468623633917462,
+      "randomized_error": 0.4450809212100105,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.397375,
+      "mse": 0.23139982964421255,
+      "randomized_error": 0.44143997485494957,
+      "rounds": 16000
+    },
+    "seed": 12,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed12/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "cf9d5532e72d4d762683309fa9f93c59a115647dfeaeecb2f9f8e17a91237485",
+    "validation": {
+      "classification_error": 0.38,
+      "mse": 0.22912426480544018,
+      "randomized_error": 0.4371920766194373,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.35275,
+      "mse": 0.2227254712015809,
+      "randomized_error": 0.4431333924493996,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed13/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "5cbaf76cf171899dda64b8217752e58e4eb54e40f5a7172433dceacdcfa80696",
+    "validation": {
+      "classification_error": 0.366,
+      "mse": 0.22216195589413235,
+      "randomized_error": 0.44116386533579394,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.39825,
+      "mse": 0.3982499999987051,
+      "randomized_error": 0.39825000000039096,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed13/ogb_27de1be4d382.npz",
+    "trace_sha256": "66a8e0c696d0d3deb747dcf262966bdcb3a7027003befbe244c4f971f70ce635",
+    "validation": {
+      "classification_error": 0.384,
+      "mse": 0.38399999997697887,
+      "randomized_error": 0.3840000000081596,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3525625,
+      "mse": 0.22272531062224502,
+      "randomized_error": 0.44313198433262374,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed13/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "d29f95378659e236c094bc78ade5c2ee9b3a53ad65357d70641b58d3a27e8924",
+    "validation": {
+      "classification_error": 0.365,
+      "mse": 0.22215128077808807,
+      "randomized_error": 0.44117906339977114,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.39825,
+      "mse": 0.39824999999999905,
+      "randomized_error": 0.3982500000000002,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed13/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "90ea760897c475f4985f514357e5516fc7fd3a1fa9b10d442333e7fea11e64a9",
+    "validation": {
+      "classification_error": 0.384,
+      "mse": 0.3839999999411543,
+      "randomized_error": 0.3840000000149097,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.4018125,
+      "mse": 0.22827197636120733,
+      "randomized_error": 0.45788434660124233,
+      "rounds": 16000
+    },
+    "seed": 13,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed13/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "bb613407e611cb58202609f514b25d9e6f73385e2e67cdd57aeb2ada51e31894",
+    "validation": {
+      "classification_error": 0.386,
+      "mse": 0.23353207711124585,
+      "randomized_error": 0.4500349646551116,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.360625,
+      "mse": 0.22366483660453917,
+      "randomized_error": 0.4451615859672612,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.18420680743952367,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed14/ogb_1ca5b25e18aa.npz",
+    "trace_sha256": "2e5e2d20ee0242feb49d7b027423c0e0b41a06cf4a47951e0f63d35b1ced981d",
+    "validation": {
+      "classification_error": 0.379,
+      "mse": 0.2269114395964009,
+      "randomized_error": 0.4492161819256766,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4049375,
+      "mse": 0.402840359974934,
+      "randomized_error": 0.4052908947787462,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed14/ogb_27de1be4d382.npz",
+    "trace_sha256": "6d026a80087b763e47c5b695ff94fe2aa861dfdb86bf284f0ca4a692fb289ef7",
+    "validation": {
+      "classification_error": 0.4165,
+      "mse": 0.41649980145330323,
+      "randomized_error": 0.41650003140073627,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3605,
+      "mse": 0.2236625313157537,
+      "randomized_error": 0.4451606031255772,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 0.04605170185988092,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed14/evaluation/ogb_33a38e720d2e.npz",
+    "trace_sha256": "86da40f535f6ee1bfe9a2f9314bf62512e1d1c2082a87353aab85a9cf9f4399b",
+    "validation": {
+      "classification_error": 0.3775,
+      "mse": 0.22690008869075062,
+      "randomized_error": 0.44921421424071534,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": false,
+    "evaluation": {
+      "classification_error": 0.4044375,
+      "mse": 0.4044374999920882,
+      "randomized_error": 0.4044375000038017,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 100,
+      "eta": 1.0,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/ogb_rates/probabilities_seed14/ogb_97c92eeec4bf.npz",
+    "trace_sha256": "ff8188b56a43e42ecccf84d3e27ffc5388dccc8aa3e60a5b5c0bf2f26d489a72",
+    "validation": {
+      "classification_error": 0.3945,
+      "mse": 0.318994218212294,
+      "randomized_error": 0.4230621414264839,
+      "rounds": 2000
+    }
+  },
+  {
+    "default_rate": true,
+    "evaluation": {
+      "classification_error": 0.3823125,
+      "mse": 0.23403440373937479,
+      "randomized_error": 0.4619943381685598,
+      "rounds": 16000
+    },
+    "seed": 14,
+    "selection": "none: evaluate every originally declared stage rate, report default separately",
+    "specification": {
+      "N": 5,
+      "eta": 0.32188758248682003,
+      "family": "ogb"
+    },
+    "stream": "probabilities",
+    "trace": "experiments/out/mechanisms/finite_counts/probabilities_seed14/evaluation/ogb_dae11b7ccfff.npz",
+    "trace_sha256": "f1d976f0e1e9c4878514fac5de862010aaa8231eb76b6a2a1a400586178f8f3c",
+    "validation": {
+      "classification_error": 0.3845,
+      "mse": 0.23232780506053566,
+      "randomized_error": 0.4385569209664982,
+      "rounds": 2000
+    }
+  }
+]

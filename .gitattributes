@@ -1,0 +1,5 @@
+# Preserve the archived hashes, including the CSV writer's CRLF records.
+iclr2027/reference/** -text
+iclr2027/reference/**/*.csv whitespace=cr-at-eol
+*.py text eol=lf
+*.npz binary
